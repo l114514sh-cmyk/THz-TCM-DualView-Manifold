@@ -1,0 +1,956 @@
+{
+  "suite_a_inhouse_10seed": {
+    "Astragali_Radix": {
+      "Raw_SVM": {
+        "scan_mean": 74.96,
+        "scan_sd": 1.14,
+        "scan_ci95": 0.75,
+        "pellet_mean": 84.62,
+        "pellet_sd": 1.12,
+        "macro_f1_mean": 74.92
+      },
+      "V23_Inv_Only": {
+        "scan_mean": 87.2,
+        "scan_sd": 0.71,
+        "scan_ci95": 0.46,
+        "pellet_mean": 91.38,
+        "pellet_sd": 1.04,
+        "macro_f1_mean": 87.26
+      },
+      "V3_MKF_DualMetric": {
+        "scan_mean": 90.07,
+        "scan_sd": 1.32,
+        "scan_ci95": 0.86,
+        "pellet_mean": 92.75,
+        "pellet_sd": 1.35,
+        "macro_f1_mean": 90.08
+      },
+      "V3_Stack6": {
+        "scan_mean": 90.13,
+        "scan_sd": 1.33,
+        "scan_ci95": 0.87,
+        "pellet_mean": 93.25,
+        "pellet_sd": 1.5,
+        "macro_f1_mean": 90.15
+      },
+      "V3_ShieldNet_Gated": {
+        "scan_mean": 90.13,
+        "scan_sd": 1.33,
+        "scan_ci95": 0.87,
+        "pellet_mean": 93.25,
+        "pellet_sd": 1.5,
+        "macro_f1_mean": 90.15,
+        "pellet_obj_fused_mean": 94.38,
+        "pellet_obj_fused_sd": 1.28
+      },
+      "stats": {
+        "mcnemar_seed42_vs_raw_p": 0.0,
+        "mcnemar_seed42_vs_inv_p": 0.022656,
+        "paired_t_10seed_vs_raw_p": 0.0,
+        "wilcoxon_10seed_vs_raw_p": 0.001953,
+        "paired_t_10seed_vs_inv_p": 1e-06,
+        "mean_selected_f_hi": 0.848,
+        "mean_clean_gate": 1.0,
+        "mean_kernel_weights": {
+          "V_amp": 0.162,
+          "V_cep": 0.118,
+          "V_diel": 0.143,
+          "V_inv": 0.466,
+          "V_td": 0.111
+        }
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "Raw_SVM": {
+        "scan_mean": 80.02,
+        "scan_sd": 0.94,
+        "scan_ci95": 0.61,
+        "pellet_mean": 85.7,
+        "pellet_sd": 1.19,
+        "macro_f1_mean": 80.06
+      },
+      "V23_Inv_Only": {
+        "scan_mean": 94.25,
+        "scan_sd": 0.52,
+        "scan_ci95": 0.34,
+        "pellet_mean": 98.8,
+        "pellet_sd": 0.6,
+        "macro_f1_mean": 94.26
+      },
+      "V3_MKF_DualMetric": {
+        "scan_mean": 96.63,
+        "scan_sd": 0.51,
+        "scan_ci95": 0.33,
+        "pellet_mean": 98.7,
+        "pellet_sd": 0.64,
+        "macro_f1_mean": 96.64
+      },
+      "V3_Stack6": {
+        "scan_mean": 96.67,
+        "scan_sd": 0.4,
+        "scan_ci95": 0.26,
+        "pellet_mean": 98.5,
+        "pellet_sd": 0.67,
+        "macro_f1_mean": 96.68
+      },
+      "V3_ShieldNet_Gated": {
+        "scan_mean": 96.67,
+        "scan_sd": 0.4,
+        "scan_ci95": 0.26,
+        "pellet_mean": 98.5,
+        "pellet_sd": 0.67,
+        "macro_f1_mean": 96.68,
+        "pellet_obj_fused_mean": 98.7,
+        "pellet_obj_fused_sd": 0.64
+      },
+      "stats": {
+        "mcnemar_seed42_vs_raw_p": 0.0,
+        "mcnemar_seed42_vs_inv_p": 0.001544,
+        "paired_t_10seed_vs_raw_p": 0.0,
+        "wilcoxon_10seed_vs_raw_p": 0.001953,
+        "paired_t_10seed_vs_inv_p": 1e-06,
+        "mean_selected_f_hi": 0.801,
+        "mean_clean_gate": 1.0,
+        "mean_kernel_weights": {
+          "V_amp": 0.097,
+          "V_cep": 0.104,
+          "V_diel": 0.098,
+          "V_inv": 0.6,
+          "V_td": 0.101
+        }
+      }
+    },
+    "Gastrodia_elata": {
+      "Raw_SVM": {
+        "scan_mean": 95.49,
+        "scan_sd": 1.11,
+        "scan_ci95": 0.72,
+        "pellet_mean": 97.32,
+        "pellet_sd": 1.2,
+        "macro_f1_mean": 95.49
+      },
+      "V23_Inv_Only": {
+        "scan_mean": 96.93,
+        "scan_sd": 0.25,
+        "scan_ci95": 0.17,
+        "pellet_mean": 97.93,
+        "pellet_sd": 0.56,
+        "macro_f1_mean": 96.94
+      },
+      "V3_MKF_DualMetric": {
+        "scan_mean": 98.29,
+        "scan_sd": 0.62,
+        "scan_ci95": 0.41,
+        "pellet_mean": 99.27,
+        "pellet_sd": 0.98,
+        "macro_f1_mean": 98.29
+      },
+      "V3_Stack6": {
+        "scan_mean": 98.27,
+        "scan_sd": 0.55,
+        "scan_ci95": 0.36,
+        "pellet_mean": 99.39,
+        "pellet_sd": 0.98,
+        "macro_f1_mean": 98.27
+      },
+      "V3_ShieldNet_Gated": {
+        "scan_mean": 98.27,
+        "scan_sd": 0.55,
+        "scan_ci95": 0.36,
+        "pellet_mean": 99.39,
+        "pellet_sd": 0.98,
+        "macro_f1_mean": 98.27,
+        "pellet_obj_fused_mean": 99.63,
+        "pellet_obj_fused_sd": 0.78
+      },
+      "stats": {
+        "mcnemar_seed42_vs_raw_p": 0.030884,
+        "mcnemar_seed42_vs_inv_p": 0.143463,
+        "paired_t_10seed_vs_raw_p": 1.7e-05,
+        "wilcoxon_10seed_vs_raw_p": 0.001953,
+        "paired_t_10seed_vs_inv_p": 2.5e-05,
+        "mean_selected_f_hi": 0.935,
+        "mean_clean_gate": 1.0,
+        "mean_kernel_weights": {
+          "V_amp": 0.194,
+          "V_cep": 0.109,
+          "V_diel": 0.184,
+          "V_inv": 0.412,
+          "V_td": 0.101
+        }
+      }
+    },
+    "cross_matrix_avg": {
+      "Raw_SVM": {
+        "scan_mean": 83.49,
+        "pellet_mean": 89.21
+      },
+      "V23_Inv_Only": {
+        "scan_mean": 92.79,
+        "pellet_mean": 96.04
+      },
+      "V3_MKF_DualMetric": {
+        "scan_mean": 95.0,
+        "pellet_mean": 96.91
+      },
+      "V3_Stack6": {
+        "scan_mean": 95.02,
+        "pellet_mean": 97.05
+      },
+      "V3_ShieldNet_Gated": {
+        "scan_mean": 95.02,
+        "pellet_mean": 97.05
+      }
+    }
+  },
+  "suite_b_6cohort_and_ablation": {
+    "Astragali_Radix": {
+      "1_Raw": {
+        "scan": 76.32,
+        "group": 86.25
+      },
+      "2_plus_Vinv": {
+        "scan": 86.9,
+        "group": 91.25
+      },
+      "3_plus_Vdiel_td": {
+        "scan": 87.15,
+        "group": 91.25
+      },
+      "4_plus_Vcep": {
+        "scan": 87.15,
+        "group": 91.25
+      },
+      "5_plus_BandPrune": {
+        "scan": 87.91,
+        "group": 91.25
+      },
+      "6_plus_DualMKF_Stack6": {
+        "scan": 90.18,
+        "group": 93.75
+      },
+      "7_plus_ObjDist_Gate": {
+        "scan": 90.18,
+        "group": 93.75
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "1_Raw": {
+        "scan": 78.56,
+        "group": 84.0
+      },
+      "2_plus_Vinv": {
+        "scan": 94.19,
+        "group": 99.0
+      },
+      "3_plus_Vdiel_td": {
+        "scan": 94.59,
+        "group": 99.0
+      },
+      "4_plus_Vcep": {
+        "scan": 94.59,
+        "group": 99.0
+      },
+      "5_plus_BandPrune": {
+        "scan": 95.79,
+        "group": 97.0
+      },
+      "6_plus_DualMKF_Stack6": {
+        "scan": 96.99,
+        "group": 99.0
+      },
+      "7_plus_ObjDist_Gate": {
+        "scan": 96.99,
+        "group": 99.0
+      }
+    },
+    "Gastrodia_elata": {
+      "1_Raw": {
+        "scan": 95.79,
+        "group": 97.56
+      },
+      "2_plus_Vinv": {
+        "scan": 97.52,
+        "group": 100.0
+      },
+      "3_plus_Vdiel_td": {
+        "scan": 98.76,
+        "group": 100.0
+      },
+      "4_plus_Vcep": {
+        "scan": 98.76,
+        "group": 100.0
+      },
+      "5_plus_BandPrune": {
+        "scan": 98.76,
+        "group": 100.0
+      },
+      "6_plus_DualMKF_Stack6": {
+        "scan": 98.27,
+        "group": 100.0
+      },
+      "7_plus_ObjDist_Gate": {
+        "scan": 98.27,
+        "group": 100.0
+      }
+    },
+    "RDG_KidneyStones": {
+      "1_Raw": {
+        "scan": 88.67,
+        "group": 93.75
+      },
+      "2_plus_Vinv": {
+        "scan": 86.71,
+        "group": 87.5
+      },
+      "3_plus_Vdiel": {
+        "scan": 85.68,
+        "group": 87.5
+      },
+      "4_plus_Vcep": {
+        "scan": 86.49,
+        "group": 87.5
+      },
+      "5_plus_DualMKF": {
+        "scan": 88.62,
+        "group": 87.5
+      },
+      "6_plus_Stack6": {
+        "scan": 92.81,
+        "group": 93.75
+      },
+      "7_plus_ObjDist_Gate": {
+        "scan": 90.96,
+        "group_vote": 93.75,
+        "group_obj_fused": 93.75,
+        "ratio": "15/16",
+        "mean_gate": 0.9036
+      }
+    },
+    "Zenodo_Luo2026": {
+      "pre_to_pst": {
+        "raw_scan": 66.1,
+        "v3_stack_scan": 100.0,
+        "v3_gated_scan": 100.0,
+        "v3_mount_vote": 100.0,
+        "v3_mount_dist_fused": 100.0,
+        "v3_mount_bci_dist": 100.0,
+        "d_amp": 0.333,
+        "g_amp": 1.0
+      },
+      "pre_to_rdry": {
+        "raw_scan": 83.33,
+        "v3_stack_scan": 95.17,
+        "v3_gated_scan": 95.17,
+        "v3_mount_vote": 100.0,
+        "v3_mount_dist_fused": 100.0,
+        "v3_mount_bci_dist": 100.0,
+        "d_amp": 0.0125,
+        "g_amp": 1.0
+      }
+    },
+    "Mendeley_2026": {
+      "1_Raw_an": {
+        "scan": 57.56,
+        "group": 60.47
+      },
+      "2_plus_Vinv": {
+        "scan": 52.91,
+        "group": 53.49
+      },
+      "3_plus_Vdiel": {
+        "scan": 48.84,
+        "group": 48.84
+      },
+      "4_plus_Vcep": {
+        "scan": 50.0,
+        "group": 48.84
+      },
+      "5_plus_DualMKF": {
+        "scan": 45.35,
+        "group": 44.19
+      },
+      "6_plus_Stack6": {
+        "scan": 51.16,
+        "group": 51.16
+      },
+      "7_plus_ObjDist_Gate": {
+        "scan": 51.16,
+        "group_vote": 51.16,
+        "group_obj_fused": 48.84,
+        "mean_gate": 1.0
+      }
+    }
+  },
+  "suite_c_fft_shift_curve": {
+    "Astragali_Radix": {
+      "1.05": {
+        "ungated_scan": 51.13,
+        "gated_scan": 87.66,
+        "ungated_pellet": 51.25,
+        "gated_pellet": 90.0,
+        "d_amp": 28.689,
+        "g_amp": 0.0
+      },
+      "1.20": {
+        "ungated_scan": 71.54,
+        "gated_scan": 87.41,
+        "ungated_pellet": 80.0,
+        "gated_pellet": 90.0,
+        "d_amp": 9.646,
+        "g_amp": 0.0
+      },
+      "1.35": {
+        "ungated_scan": 85.64,
+        "gated_scan": 87.41,
+        "ungated_pellet": 90.0,
+        "gated_pellet": 90.0,
+        "d_amp": 1.903,
+        "g_amp": 0.0576
+      },
+      "1.50": {
+        "ungated_scan": 90.68,
+        "gated_scan": 90.68,
+        "ungated_pellet": 93.75,
+        "gated_pellet": 93.75,
+        "d_amp": 0.021,
+        "g_amp": 1.0
+      },
+      "1.65": {
+        "ungated_scan": 85.14,
+        "gated_scan": 88.92,
+        "ungated_pellet": 87.5,
+        "gated_pellet": 91.25,
+        "d_amp": 1.265,
+        "g_amp": 0.205
+      },
+      "1.80": {
+        "ungated_scan": 65.49,
+        "gated_scan": 87.41,
+        "ungated_pellet": 65.0,
+        "gated_pellet": 90.0,
+        "d_amp": 4.179,
+        "g_amp": 0.0007
+      },
+      "1.95": {
+        "ungated_scan": 53.65,
+        "gated_scan": 87.66,
+        "ungated_pellet": 53.75,
+        "gated_pellet": 91.25,
+        "d_amp": 7.958,
+        "g_amp": 0.0
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "1.05": {
+        "ungated_scan": 39.08,
+        "gated_scan": 93.99,
+        "ungated_pellet": 39.0,
+        "gated_pellet": 97.0,
+        "d_amp": 35.398,
+        "g_amp": 0.0
+      },
+      "1.20": {
+        "ungated_scan": 56.31,
+        "gated_scan": 94.19,
+        "ungated_pellet": 55.0,
+        "gated_pellet": 98.0,
+        "d_amp": 11.897,
+        "g_amp": 0.0
+      },
+      "1.35": {
+        "ungated_scan": 86.37,
+        "gated_scan": 94.59,
+        "ungated_pellet": 90.0,
+        "gated_pellet": 100.0,
+        "d_amp": 2.349,
+        "g_amp": 0.0275
+      },
+      "1.50": {
+        "ungated_scan": 95.19,
+        "gated_scan": 95.19,
+        "ungated_pellet": 99.0,
+        "gated_pellet": 99.0,
+        "d_amp": 0.014,
+        "g_amp": 1.0
+      },
+      "1.65": {
+        "ungated_scan": 92.18,
+        "gated_scan": 93.99,
+        "ungated_pellet": 96.0,
+        "gated_pellet": 99.0,
+        "d_amp": 1.519,
+        "g_amp": 0.1256
+      },
+      "1.80": {
+        "ungated_scan": 72.95,
+        "gated_scan": 93.59,
+        "ungated_pellet": 74.0,
+        "gated_pellet": 98.0,
+        "d_amp": 5.077,
+        "g_amp": 0.0001
+      },
+      "1.95": {
+        "ungated_scan": 57.92,
+        "gated_scan": 93.39,
+        "ungated_pellet": 57.0,
+        "gated_pellet": 98.0,
+        "d_amp": 9.702,
+        "g_amp": 0.0
+      }
+    },
+    "Gastrodia_elata": {
+      "1.05": {
+        "ungated_scan": 87.62,
+        "gated_scan": 98.51,
+        "ungated_pellet": 87.8,
+        "gated_pellet": 100.0,
+        "d_amp": 30.278,
+        "g_amp": 0.0
+      },
+      "1.20": {
+        "ungated_scan": 94.8,
+        "gated_scan": 98.51,
+        "ungated_pellet": 97.56,
+        "gated_pellet": 100.0,
+        "d_amp": 10.225,
+        "g_amp": 0.0
+      },
+      "1.35": {
+        "ungated_scan": 99.26,
+        "gated_scan": 98.51,
+        "ungated_pellet": 100.0,
+        "gated_pellet": 100.0,
+        "d_amp": 2.056,
+        "g_amp": 0.0869
+      },
+      "1.50": {
+        "ungated_scan": 99.5,
+        "gated_scan": 99.5,
+        "ungated_pellet": 100.0,
+        "gated_pellet": 100.0,
+        "d_amp": 0.05,
+        "g_amp": 1.0
+      },
+      "1.65": {
+        "ungated_scan": 99.01,
+        "gated_scan": 98.51,
+        "ungated_pellet": 100.0,
+        "gated_pellet": 100.0,
+        "d_amp": 1.327,
+        "g_amp": 0.21
+      },
+      "1.80": {
+        "ungated_scan": 97.28,
+        "gated_scan": 98.51,
+        "ungated_pellet": 97.56,
+        "gated_pellet": 100.0,
+        "d_amp": 4.359,
+        "g_amp": 0.0007
+      },
+      "1.95": {
+        "ungated_scan": 97.03,
+        "gated_scan": 98.51,
+        "ungated_pellet": 97.56,
+        "gated_pellet": 100.0,
+        "d_amp": 8.299,
+        "g_amp": 0.0
+      }
+    }
+  },
+  "suite_d_ood_js_ostta_and_adulterant": {
+    "inhouse_9_extrap": {
+      "Astragali_Radix": {
+        "Frozen": 78.47,
+        "Naive_Full_TTA": 79.94,
+        "JS_OSTTA": 80.36,
+        "gamma_js_mean": 0.913
+      },
+      "Ziziphi_Spinosae_Semen": {
+        "Frozen": 85.81,
+        "Naive_Full_TTA": 89.48,
+        "JS_OSTTA": 89.48,
+        "gamma_js_mean": 0.932
+      },
+      "Gastrodia_elata": {
+        "Frozen": 97.65,
+        "Naive_Full_TTA": 96.59,
+        "JS_OSTTA": 97.01,
+        "gamma_js_mean": 0.856
+      }
+    },
+    "dian_zaoren_adulterant": {
+      "tau_q99_oof": 3.751,
+      "id_oof_q_med": 1.097,
+      "dian_q_min_med_max": [
+        11.65,
+        13.8,
+        19.43
+      ],
+      "dian_blocked_pct": 100.0,
+      "auroc_Q": 0.998
+    },
+    "yanan_17day_unseen_origin": {
+      "n_scans": 347,
+      "yanan_q_min_med_max": [
+        6.99,
+        14.8,
+        85.91
+      ],
+      "yanan_blocked_pct": 100.0,
+      "auroc_Q": 0.998
+    }
+  },
+  "suite_e_multi_alpha_conformal": {
+    "Astragali_Radix": {
+      "alpha_0.05": {
+        "naive_scan_cov": 95.21,
+        "naive_scan_size": 1.79,
+        "group_split_cov": 95.0,
+        "group_split_size": 1.69,
+        "group_cv_plus_cov": 97.5,
+        "group_cv_plus_size": 1.29,
+        "singleton_rate_pct": 77.5,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 91.69,
+        "naive_scan_size": 1.35,
+        "group_split_cov": 95.0,
+        "group_split_size": 1.69,
+        "group_cv_plus_cov": 93.75,
+        "group_cv_plus_size": 1.02,
+        "singleton_rate_pct": 97.5,
+        "singleton_acc_pct": 93.59
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 89.67,
+        "naive_scan_size": 1.14,
+        "group_split_cov": 95.0,
+        "group_split_size": 1.69,
+        "group_cv_plus_cov": 93.75,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 93.75
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 86.65,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 93.75,
+        "group_split_size": 1.04,
+        "group_cv_plus_cov": 93.75,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 93.75
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "alpha_0.05": {
+        "naive_scan_cov": 96.19,
+        "naive_scan_size": 1.11,
+        "group_split_cov": 99.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.02,
+        "singleton_rate_pct": 98.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 93.59,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 99.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 93.59,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 99.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 93.59,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 99.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      }
+    },
+    "Gastrodia_elata": {
+      "alpha_0.05": {
+        "naive_scan_cov": 97.77,
+        "naive_scan_size": 1.01,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 98.78,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 98.78
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 97.77,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 98.78,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 98.78
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 97.77,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 98.78,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 98.78
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 97.77,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 98.78,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 98.78
+      }
+    },
+    "RDG_KidneyStones": {
+      "alpha_0.05": {
+        "naive_scan_cov": 96.19,
+        "naive_scan_size": 1.47,
+        "group_split_cov": 93.75,
+        "group_split_size": 1.19,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 4.0,
+        "singleton_rate_pct": 0.0,
+        "singleton_acc_pct": null
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 92.51,
+        "naive_scan_size": 1.3,
+        "group_split_cov": 93.75,
+        "group_split_size": 1.19,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.81,
+        "singleton_rate_pct": 62.5,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 89.13,
+        "naive_scan_size": 1.2,
+        "group_split_cov": 93.75,
+        "group_split_size": 1.19,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.81,
+        "singleton_rate_pct": 62.5,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 88.78,
+        "naive_scan_size": 1.17,
+        "group_split_cov": 93.75,
+        "group_split_size": 1.19,
+        "group_cv_plus_cov": 93.75,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 93.75
+      }
+    },
+    "Zenodo_Luo2026_Polymers": {
+      "alpha_0.05": {
+        "naive_scan_cov": 100.0,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 100.0,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 100.0,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 100.0,
+        "naive_scan_size": 1.0,
+        "group_split_cov": 100.0,
+        "group_split_size": 1.0,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 1.0,
+        "singleton_rate_pct": 100.0,
+        "singleton_acc_pct": 100.0
+      }
+    },
+    "Mendeley_2026_Ginseng": {
+      "alpha_0.05": {
+        "naive_scan_cov": 95.35,
+        "naive_scan_size": 1.84,
+        "group_split_cov": 93.02,
+        "group_split_size": 1.81,
+        "group_cv_plus_cov": 100.0,
+        "group_cv_plus_size": 2.0,
+        "singleton_rate_pct": 0.0,
+        "singleton_acc_pct": null
+      },
+      "alpha_0.10": {
+        "naive_scan_cov": 93.02,
+        "naive_scan_size": 1.76,
+        "group_split_cov": 93.02,
+        "group_split_size": 1.81,
+        "group_cv_plus_cov": 95.35,
+        "group_cv_plus_size": 1.95,
+        "singleton_rate_pct": 4.65,
+        "singleton_acc_pct": 0.0
+      },
+      "alpha_0.15": {
+        "naive_scan_cov": 93.02,
+        "naive_scan_size": 1.72,
+        "group_split_cov": 93.02,
+        "group_split_size": 1.81,
+        "group_cv_plus_cov": 95.35,
+        "group_cv_plus_size": 1.93,
+        "singleton_rate_pct": 6.98,
+        "singleton_acc_pct": 33.33
+      },
+      "alpha_0.20": {
+        "naive_scan_cov": 90.7,
+        "naive_scan_size": 1.69,
+        "group_split_cov": 93.02,
+        "group_split_size": 1.77,
+        "group_cv_plus_cov": 90.7,
+        "group_cv_plus_size": 1.81,
+        "singleton_rate_pct": 18.6,
+        "singleton_acc_pct": 50.0
+      }
+    }
+  },
+  "suite_f_oob_bounds_and_yscramble": {
+    "Astragali_Radix": {
+      "n_groups": 80,
+      "n_classes": 4,
+      "scan_1nn_acc_pct": 80.35,
+      "scan_cover_hart_ceiling_pct": 89.43,
+      "group_1nn_acc_pct": 81.25,
+      "group_cover_hart_ceiling_pct": 89.95,
+      "oof_min_bhat_dist": 0.08,
+      "hardest_class_pair": "Datong (SX) vs Guyang (IM)",
+      "oof_bhat_err_upper_pct": 46.14,
+      "oof_fisher_snr": 0.336
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "n_groups": 100,
+      "n_classes": 5,
+      "scan_1nn_acc_pct": 88.18,
+      "scan_cover_hart_ceiling_pct": 93.85,
+      "group_1nn_acc_pct": 91.0,
+      "group_cover_hart_ceiling_pct": 95.37,
+      "oof_min_bhat_dist": 0.5,
+      "hardest_class_pair": "SJZ/BZ vs Tongrentang (AH)",
+      "oof_bhat_err_upper_pct": 30.34,
+      "oof_fisher_snr": 5.219
+    },
+    "Gastrodia_elata": {
+      "n_groups": 82,
+      "n_classes": 4,
+      "scan_1nn_acc_pct": 96.53,
+      "scan_cover_hart_ceiling_pct": 98.25,
+      "group_1nn_acc_pct": 97.56,
+      "group_cover_hart_ceiling_pct": 98.77,
+      "oof_min_bhat_dist": 0.244,
+      "hardest_class_pair": "Bozhou (AH) vs Changbai (JL)",
+      "oof_bhat_err_upper_pct": 39.19,
+      "oof_fisher_snr": 50.094
+    },
+    "RDG_KidneyStones": {
+      "n_groups": 16,
+      "n_classes": 4,
+      "scan_1nn_acc_pct": 81.13,
+      "scan_cover_hart_ceiling_pct": 89.88,
+      "group_1nn_acc_pct": 87.5,
+      "group_cover_hart_ceiling_pct": 93.47,
+      "oof_min_bhat_dist": 0.302,
+      "hardest_class_pair": "Type_1a vs Type_3a",
+      "oof_bhat_err_upper_pct": 36.98,
+      "oof_fisher_snr": 2.453
+    },
+    "Zenodo_Luo2026_Polymers": {
+      "n_groups": 74,
+      "n_classes": 4,
+      "scan_1nn_acc_pct": 100.0,
+      "scan_cover_hart_ceiling_pct": 100.0,
+      "group_1nn_acc_pct": 100.0,
+      "group_cover_hart_ceiling_pct": 100.0,
+      "oof_min_bhat_dist": 0.632,
+      "hardest_class_pair": "PEEK vs PTFE",
+      "oof_bhat_err_upper_pct": 26.57,
+      "oof_fisher_snr": 3.692
+    },
+    "Mendeley_2026_Ginseng": {
+      "n_groups": 43,
+      "n_classes": 2,
+      "scan_1nn_acc_pct": 63.37,
+      "scan_cover_hart_ceiling_pct": 75.86,
+      "group_1nn_acc_pct": 65.12,
+      "group_cover_hart_ceiling_pct": 77.49,
+      "oof_min_bhat_dist": 0.135,
+      "hardest_class_pair": "0 vs 1",
+      "oof_bhat_err_upper_pct": 43.68,
+      "oof_fisher_snr": 0.008
+    },
+    "group_y_scrambling_100": {
+      "Astragali_Radix": {
+        "observed_v3_scan": 90.13,
+        "null_mean": 23.68,
+        "null_sd": 3.94,
+        "null_max": 33.0,
+        "p_value": 0.0099
+      },
+      "Ziziphi_Spinosae_Semen": {
+        "observed_v3_scan": 96.67,
+        "null_mean": 18.76,
+        "null_sd": 3.21,
+        "null_max": 27.66,
+        "p_value": 0.0099
+      },
+      "Gastrodia_elata": {
+        "observed_v3_scan": 98.27,
+        "null_mean": 23.92,
+        "null_sd": 4.11,
+        "null_max": 36.63,
+        "p_value": 0.0099
+      }
+    }
+  },
+  "elapsed_sec": 2069.68
+}

@@ -1,0 +1,235 @@
+{
+  "transfer1_cepstral_cmvn": {
+    "Astragali_Radix": {
+      "scan": 79.85,
+      "pellet": 86.25
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "scan": 79.36,
+      "pellet": 89.0
+    },
+    "Gastrodia_elata": {
+      "scan": 96.29,
+      "pellet": 96.34
+    },
+    "RDG_KidneyStones": {
+      "pixel": 84.53,
+      "stone": 100.0
+    },
+    "Luo2026_pre_to_pst": 73.9,
+    "Luo2026_pre_to_rdry": 50.0
+  },
+  "transfer2_epo_calibration": {
+    "Astragali_Radix": {
+      "scan": 87.15,
+      "pellet": 91.25,
+      "chosen_r": [
+        5,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "scan": 94.59,
+      "pellet": 99.0,
+      "chosen_r": [
+        5,
+        5,
+        1,
+        1,
+        3
+      ]
+    },
+    "Gastrodia_elata": {
+      "scan": 96.78,
+      "pellet": 98.78,
+      "chosen_r": [
+        3,
+        1,
+        5,
+        1,
+        1
+      ]
+    },
+    "RDG_KidneyStones": {
+      "pixel": 86.25,
+      "stone": 93.75,
+      "chosen_r": [
+        1,
+        1,
+        3,
+        5
+      ]
+    },
+    "Luo2026_state_shift": {
+      "r=1": {
+        "pre_to_pst": 82.71,
+        "pre_to_rdry": 83.33
+      },
+      "r=2": {
+        "pre_to_pst": 83.05,
+        "pre_to_rdry": 83.33
+      },
+      "r=3": {
+        "pre_to_pst": 83.05,
+        "pre_to_rdry": 83.33
+      },
+      "r=5": {
+        "pre_to_pst": 83.05,
+        "pre_to_rdry": 83.33
+      }
+    }
+  },
+  "transfer3_subspace_alignment_and_transfer4_shot": {
+    "Luo_pre_to_pst": {
+      "Frozen_SVM": 82.2,
+      "SubspaceAlignment_SA": 76.44,
+      "SHOT_ProtoTTA": 82.2,
+      "Q_med": 5.834
+    },
+    "Luo_pre_to_rdry": {
+      "Frozen_SVM": 66.67,
+      "SubspaceAlignment_SA": 66.67,
+      "SHOT_ProtoTTA": 66.67,
+      "Q_med": 3.09
+    },
+    "Extrap9_Astragali_Radix": {
+      "Frozen_mean": 76.37,
+      "SubspaceAlignment_SA_mean": 68.13,
+      "SHOT_ProtoTTA_mean": 75.52
+    },
+    "Extrap9_Ziziphi_Spinosae_Semen": {
+      "Frozen_mean": 77.46,
+      "SubspaceAlignment_SA_mean": 73.12,
+      "SHOT_ProtoTTA_mean": 75.3
+    },
+    "Extrap9_Gastrodia_elata": {
+      "Frozen_mean": 95.72,
+      "SubspaceAlignment_SA_mean": 91.45,
+      "SHOT_ProtoTTA_mean": 96.15
+    }
+  },
+  "transfer5_diverse_stacker": {
+    "Astragali_Radix": {
+      "Stack6_scan_mean": 89.0,
+      "Stack6_scan_sd": 0.43,
+      "Stack6_pellet_mean": 92.08,
+      "LapSVM_scan_mean": 87.99,
+      "MLP_scan_mean": 87.41
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "Stack6_scan_mean": 95.06,
+      "Stack6_scan_sd": 0.25,
+      "Stack6_pellet_mean": 98.33,
+      "LapSVM_scan_mean": 93.99,
+      "MLP_scan_mean": 93.45
+    },
+    "Gastrodia_elata": {
+      "Stack6_scan_mean": 99.5,
+      "Stack6_scan_sd": 0.0,
+      "Stack6_pellet_mean": 100.0,
+      "LapSVM_scan_mean": 99.34,
+      "MLP_scan_mean": 98.76
+    },
+    "InHouse_cross_matrix_avg": {
+      "scan_mean": 94.52,
+      "pellet_mean": 96.8
+    },
+    "RDG_KidneyStones": {
+      "Stacker_6Exp_pixel": 90.39,
+      "Stacker_6Exp_stone": 93.75,
+      "Laplacian_pixel": 86.68,
+      "Laplacian_stone": 87.5
+    },
+    "Mendeley_2026": {
+      "Stacker_6Exp_scan": 47.67,
+      "Stacker_6Exp_tablet": 48.84,
+      "Laplacian_scan": 46.51
+    },
+    "Luo2026_state_shift": {
+      "pre_to_pst": {
+        "Stacker_6Exp_scan": 100.0,
+        "Stacker_6Exp_mount": 100.0,
+        "Laplacian_scan": 100.0
+      },
+      "pre_to_rdry": {
+        "Stacker_6Exp_scan": 83.33,
+        "Stacker_6Exp_mount": 83.33,
+        "Laplacian_scan": 83.33
+      }
+    }
+  },
+  "transfer6_subband_pruning": {
+    "Astragali_Radix": {
+      "0.22-1.04": {
+        "scan": 87.66,
+        "pellet": 91.25
+      },
+      "0.22-0.85": {
+        "scan": 88.92,
+        "pellet": 92.5
+      },
+      "0.22-0.75": {
+        "scan": 89.17,
+        "pellet": 93.75
+      },
+      "0.25-0.80": {
+        "scan": 89.42,
+        "pellet": 92.5
+      }
+    },
+    "RDG_KidneyStones": {
+      "0.2-2.2": {
+        "pixel": 85.68,
+        "stone": 87.5
+      },
+      "0.2-1.6": {
+        "pixel": 85.48,
+        "stone": 81.25
+      },
+      "0.2-1.2": {
+        "pixel": 69.17,
+        "stone": 68.75
+      }
+    }
+  },
+  "transfer7_bci_distribution": {
+    "Astragali_Radix": {
+      "n_objects": 80,
+      "obj_RBF_SVM_acc": 86.25,
+      "obj_ExtraTrees_acc": 86.25
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "n_objects": 100,
+      "obj_RBF_SVM_acc": 91.0,
+      "obj_ExtraTrees_acc": 94.0
+    },
+    "Gastrodia_elata": {
+      "n_objects": 82,
+      "obj_RBF_SVM_acc": 90.24,
+      "obj_ExtraTrees_acc": 100.0
+    },
+    "RDG_KidneyStones": {
+      "n_objects": 16,
+      "obj_RBF_SVM_acc": 68.75,
+      "obj_ExtraTrees_acc": 87.5
+    },
+    "Mendeley_2026": {
+      "n_objects": 43,
+      "obj_RBF_SVM_acc": 41.86,
+      "obj_ExtraTrees_acc": 46.51
+    },
+    "Zenodo_Luo2026": {
+      "n_pre_mounts": 26,
+      "n_pst_mounts": 24,
+      "n_rdry_mounts": 24,
+      "pre_to_pst_SVM_acc": 83.33,
+      "pre_to_pst_ExtraTrees_acc": 100.0,
+      "pre_to_rdry_SVM_acc": 100.0,
+      "pre_to_rdry_ExtraTrees_acc": 100.0
+    }
+  },
+  "notes": "Transfers 1-6 assembled from completed stdout of task-2131; Transfer 7 executed after fixing StratifiedKFold import and pandas-free factorize replacement, with Luo2026 evaluated strictly on pre->pst and pre->rdry mounting-level shifts."
+}

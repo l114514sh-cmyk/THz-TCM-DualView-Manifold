@@ -1,0 +1,494 @@
+{
+  "local_unused_20260521": {
+    "primary_count": 13,
+    "unused_scanned": 24,
+    "dedup_report": [
+      {
+        "file": "新建文件夹\\全部数据\\云南（滇枣仁）枣仁202605210443.xlsx",
+        "md5": "bc533e4352c2e6dd2ca2c6505bd7e992",
+        "status": "unique_unused"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\山西灵石酸枣仁散装大袋2026.xlsx",
+        "md5": "eb1b83d9248565c3a551629afc85c9b1",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/酸枣仁散装大袋202606070510.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\枣仁202605210448.xlsx",
+        "md5": "6d17e1415842ec46d75d497bc4ab173a",
+        "status": "unique_unused"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\枣仁202605210452.xlsx",
+        "md5": "0d9f2966571b55d6243896c1b21ad60d",
+        "status": "unique_unused"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\枣仁202605210455.xlsx",
+        "md5": "035d6879c484e8811824fa811c01cee5",
+        "status": "unique_unused"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本2.xlsx",
+        "md5": "bc533e4352c2e6dd2ca2c6505bd7e992",
+        "status": "duplicate_within_unused",
+        "match": "新建文件夹\\全部数据\\云南（滇枣仁）枣仁202605210443.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本3.xlsx",
+        "md5": "29104691eb37a86b2983265290436a70",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/盒养河北酸枣仁202606070619.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本4.xlsx",
+        "md5": "eb1b83d9248565c3a551629afc85c9b1",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/酸枣仁散装大袋202606070510.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本5.xlsx",
+        "md5": "6881180564130b2a3792174249213623",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/同仁堂安徽毫州202606070657.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本6.xlsx",
+        "md5": "fc41c1643b136effcb838f1ce2253105",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/酸枣仁信盛常河北石家庄安徽毫州202606070550.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\样本7.xlsx",
+        "md5": "578bb84ad027f394bf13fac226c380fa",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/散装50g202606070729.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\河北赞皇县枣仁202605210455.xlsx",
+        "md5": "035d6879c484e8811824fa811c01cee5",
+        "status": "duplicate_within_unused",
+        "match": "新建文件夹\\全部数据\\枣仁202605210455.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\河北邢台酸枣仁202606.xlsx",
+        "md5": "29104691eb37a86b2983265290436a70",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/盒养河北酸枣仁202606070619.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\河北酸枣仁202606070619.xlsx",
+        "md5": "29104691eb37a86b2983265290436a70",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/盒养河北酸枣仁202606070619.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\河南安阳50g20260903.xlsx",
+        "md5": "578bb84ad027f394bf13fac226c380fa",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/散装50g202606070729.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\河南安阳枣仁50g20260903.xlsx",
+        "md5": "578bb84ad027f394bf13fac226c380fa",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/散装50g202606070729.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\酸枣仁信盛常河北石家庄.xlsx",
+        "md5": "fc41c1643b136effcb838f1ce2253105",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/酸枣仁信盛常河北石家庄安徽毫州202606070550.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\酸枣仁安徽毫州202606070657.xlsx",
+        "md5": "6881180564130b2a3792174249213623",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/同仁堂安徽毫州202606070657.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\酸枣仁辽宁2026.xlsx",
+        "md5": "fc41c1643b136effcb838f1ce2253105",
+        "status": "duplicate_of_primary",
+        "match": "Ziziphi_Spinosae_Semen/酸枣仁信盛常河北石家庄安徽毫州202606070550.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\黄芪内蒙古固阳202605310518.xlsx",
+        "md5": "be5b69aa1a213060d82f0ae302676cfd",
+        "status": "duplicate_of_primary",
+        "match": "Astragali_Radix/黄芪内蒙古固阳202605310518.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\黄芪山西大同202605310205.xlsx",
+        "md5": "429cc92d2152f6179957ea116859219b",
+        "status": "duplicate_of_primary",
+        "match": "Astragali_Radix/黄芪山西大同202605310205.xlsx"
+      },
+      {
+        "file": "新建文件夹\\全部数据\\黄芪曲靖202605310559.xlsx",
+        "md5": "c1e23e2f6797d94c1a7e23668ac9079f",
+        "status": "duplicate_of_primary",
+        "match": "Astragali_Radix/黄芪曲靖202605310559.xlsx"
+      },
+      {
+        "file": "新建文件夹\\枣仁\\陕西延安枣仁202605210834.xlsx",
+        "md5": "f847f28424a5278c34d49d8d3095533f",
+        "status": "unique_unused"
+      },
+      {
+        "file": "新建文件夹\\枣仁\\陕西榆林枣仁202605210452.xlsx",
+        "md5": "0d9f2966571b55d6243896c1b21ad60d",
+        "status": "duplicate_within_unused",
+        "match": "新建文件夹\\全部数据\\枣仁202605210452.xlsx"
+      }
+    ],
+    "unique_probes": [
+      {
+        "key": "u0",
+        "file": "新建文件夹\\全部数据\\云南（滇枣仁）枣仁202605210443.xlsx",
+        "stem": "云南（滇枣仁）枣仁202605210443",
+        "sheets": [
+          "时域",
+          "频域",
+          "折射率",
+          "吸收系数"
+        ],
+        "n_scans_raw": 5,
+        "n_scans_qc_pass": 5,
+        "n_freq_pts_in_window": 358,
+        "aligned_with_022_104_358pt": true,
+        "n_mean_median": 1.9135,
+        "n_mean_range": [
+          1.8953,
+          2.349
+        ],
+        "a_mean_median": 31.65,
+        "a_mean_range": [
+          28.37,
+          42.51
+        ],
+        "ref_pow_05thz": null,
+        "ref_pow_shift_vs_0607": null,
+        "dt_p_median_ps": 4.3783,
+        "dt_p_range_ps": [
+          4.3254,
+          4.4562
+        ],
+        "sample_headers_first5": [
+          "样品1",
+          "样品2",
+          "样品3",
+          "样品4",
+          "样品5"
+        ]
+      },
+      {
+        "key": "u1",
+        "file": "新建文件夹\\全部数据\\枣仁202605210448.xlsx",
+        "stem": "枣仁202605210448",
+        "sheets": [
+          "时域",
+          "频域",
+          "折射率",
+          "吸收系数"
+        ],
+        "n_scans_raw": 3,
+        "n_scans_qc_pass": 3,
+        "n_freq_pts_in_window": 358,
+        "aligned_with_022_104_358pt": true,
+        "n_mean_median": 1.8502,
+        "n_mean_range": [
+          1.8411,
+          1.9153
+        ],
+        "a_mean_median": 31.01,
+        "a_mean_range": [
+          26.13,
+          32.91
+        ],
+        "ref_pow_05thz": null,
+        "ref_pow_shift_vs_0607": null,
+        "dt_p_median_ps": 4.1399,
+        "dt_p_range_ps": [
+          4.0798,
+          4.4548
+        ],
+        "sample_headers_first5": [
+          "样品1",
+          "样品2",
+          "样品3"
+        ]
+      },
+      {
+        "key": "u2",
+        "file": "新建文件夹\\全部数据\\枣仁202605210452.xlsx",
+        "stem": "枣仁202605210452",
+        "sheets": [
+          "时域",
+          "频域",
+          "折射率",
+          "吸收系数"
+        ],
+        "n_scans_raw": 3,
+        "n_scans_qc_pass": 3,
+        "n_freq_pts_in_window": 358,
+        "aligned_with_022_104_358pt": true,
+        "n_mean_median": 1.8549,
+        "n_mean_range": [
+          1.8537,
+          1.8923
+        ],
+        "a_mean_median": 15.87,
+        "a_mean_range": [
+          14.38,
+          16.18
+        ],
+        "ref_pow_05thz": null,
+        "ref_pow_shift_vs_0607": null,
+        "dt_p_median_ps": 4.1733,
+        "dt_p_range_ps": [
+          4.16,
+          4.356
+        ],
+        "sample_headers_first5": [
+          "样品1",
+          "样品2",
+          "样品3"
+        ]
+      },
+      {
+        "key": "u3",
+        "file": "新建文件夹\\全部数据\\枣仁202605210455.xlsx",
+        "stem": "枣仁202605210455",
+        "sheets": [
+          "时域",
+          "频域",
+          "折射率",
+          "吸收系数"
+        ],
+        "n_scans_raw": 3,
+        "n_scans_qc_pass": 3,
+        "n_freq_pts_in_window": 358,
+        "aligned_with_022_104_358pt": true,
+        "n_mean_median": 1.8659,
+        "n_mean_range": [
+          1.8536,
+          1.892
+        ],
+        "a_mean_median": 33.04,
+        "a_mean_range": [
+          30.05,
+          36.85
+        ],
+        "ref_pow_05thz": null,
+        "ref_pow_shift_vs_0607": null,
+        "dt_p_median_ps": 4.2117,
+        "dt_p_range_ps": [
+          4.1395,
+          4.3414
+        ],
+        "sample_headers_first5": [
+          "样品1",
+          "样品2",
+          "样品3"
+        ]
+      },
+      {
+        "key": "u4",
+        "file": "新建文件夹\\枣仁\\陕西延安枣仁202605210834.xlsx",
+        "stem": "陕西延安枣仁202605210834",
+        "sheets": [
+          "时域",
+          "频域",
+          "折射率",
+          "吸收系数"
+        ],
+        "n_scans_raw": 350,
+        "n_scans_qc_pass": 347,
+        "n_freq_pts_in_window": 358,
+        "aligned_with_022_104_358pt": true,
+        "n_mean_median": 1.8738,
+        "n_mean_range": [
+          1.7475,
+          2.2672
+        ],
+        "a_mean_median": 30.0,
+        "a_mean_range": [
+          21.89,
+          88.22
+        ],
+        "ref_pow_05thz": null,
+        "ref_pow_shift_vs_0607": null,
+        "dt_p_median_ps": 4.248,
+        "dt_p_range_ps": [
+          3.6277,
+          4.5789
+        ],
+        "sample_headers_first5": [
+          "样品1",
+          "样品2",
+          "样品3",
+          "样品4",
+          "样品5"
+        ]
+      }
+    ],
+    "sz_0607_ref_pow_05_median": NaN
+  },
+  "local_ginseng_v2": {
+    "n_freq": 65,
+    "freq_range_thz": [
+      0.2,
+      1.6
+    ],
+    "partitions": [
+      {
+        "partition": "G1",
+        "n_samples": 7,
+        "class0": 4,
+        "class1": 3,
+        "a_mean_cls0": 14.405,
+        "a_mean_cls1": 12.407,
+        "n_mean_cls0": 1.5059,
+        "n_mean_cls1": 1.4588,
+        "a_part_mean": 13.548,
+        "n_part_mean": 1.4857
+      },
+      {
+        "partition": "G2",
+        "n_samples": 7,
+        "class0": 3,
+        "class1": 4,
+        "a_mean_cls0": 14.1,
+        "a_mean_cls1": 11.166,
+        "n_mean_cls0": 1.4164,
+        "n_mean_cls1": 1.4618,
+        "a_part_mean": 12.423,
+        "n_part_mean": 1.4424
+      },
+      {
+        "partition": "G3",
+        "n_samples": 7,
+        "class0": 4,
+        "class1": 3,
+        "a_mean_cls0": 14.868,
+        "a_mean_cls1": 11.771,
+        "n_mean_cls0": 1.4609,
+        "n_mean_cls1": 1.3937,
+        "a_part_mean": 13.54,
+        "n_part_mean": 1.4321
+      },
+      {
+        "partition": "G4",
+        "n_samples": 7,
+        "class0": 3,
+        "class1": 4,
+        "a_mean_cls0": 10.979,
+        "a_mean_cls1": 12.253,
+        "n_mean_cls0": 1.3912,
+        "n_mean_cls1": 1.397,
+        "a_part_mean": 11.707,
+        "n_part_mean": 1.3945
+      },
+      {
+        "partition": "G5",
+        "n_samples": 7,
+        "class0": 4,
+        "class1": 3,
+        "a_mean_cls0": 8.588,
+        "a_mean_cls1": 11.72,
+        "n_mean_cls0": 1.4145,
+        "n_mean_cls1": 1.3907,
+        "a_part_mean": 9.931,
+        "n_part_mean": 1.4043
+      },
+      {
+        "partition": "G6",
+        "n_samples": 7,
+        "class0": 4,
+        "class1": 3,
+        "a_mean_cls0": 12.606,
+        "a_mean_cls1": 14.755,
+        "n_mean_cls0": 1.4395,
+        "n_mean_cls1": 1.4103,
+        "a_part_mean": 13.527,
+        "n_part_mean": 1.427
+      }
+    ]
+  },
+  "public_datasets": {
+    "zenodo_luo2026_polymers": {
+      "doi": "10.5281/zenodo.23941281",
+      "dir": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\Zenodo_Luo2026_Polymers",
+      "status": "error",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+    },
+    "rdg_kidney_stones": {
+      "doi": "10.57745/4yv9zz",
+      "dir": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\RDG_KidneyStones",
+      "status": "error",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "strathclyde_polymers": {
+      "doi": "10.15129/600b7d06-0cac-4d9e-9b31-409fb82b16ae",
+      "dir": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\Strathclyde_Polymers",
+      "title": "Data for: \"Polymer Pellet Fabrication for Accurate THz-TDS Measurements\"",
+      "landing_url": "https://pureportal.strath.ac.uk/en/datasets/600b7d06-0cac-4d9e-9b31-409fb82b16ae",
+      "discovered_links": [],
+      "downloads": [],
+      "status": "ok"
+    },
+    "mendeley_2026_ginseng": {
+      "doi": "10.17632/k4pjjjmgnr",
+      "dir": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\Mendeley_Ginseng_2026",
+      "name": "Optical Constants of Ginseng Tablets",
+      "version": 1,
+      "api_files": [
+        {
+          "filename": "Dataset.rar",
+          "size": 925329,
+          "id": "189fb10e-382f-4ff5-a723-78181c54ffcb"
+        }
+      ],
+      "downloads": [
+        {
+          "file": "Dataset.rar",
+          "status": "downloaded",
+          "bytes": 925329,
+          "path": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\Mendeley_Ginseng_2026\\Dataset.rar"
+        }
+      ],
+      "status": "ok"
+    },
+    "zenodo_skin_thz": {
+      "doi": "10.5281/zenodo.17108141",
+      "dir": "E:\\论文\\THz_TCM_Research\\01_原始实验数据\\External_Public_THz\\Zenodo_Skin_THz",
+      "title": "Terahertz Time Domain Spectroscopy of skin cancer, eczema and psoriasis patients",
+      "api_files": [
+        {
+          "key": "dry_skin_type.xlsx",
+          "size": 10285
+        },
+        {
+          "key": "raw files dry skin.zip",
+          "size": 276871986
+        },
+        {
+          "key": "raw files skin cancer.zip",
+          "size": 91380205
+        }
+      ],
+      "xlsx_sheets": {
+        "Sheet1": [
+          "S003",
+          "p",
+          "'psoriasis'",
+          "'left extensor surface elbow'"
+        ]
+      },
+      "status": "error",
+      "error": "RemoteDisconnected('Remote end closed connection without response')"
+    }
+  }
+}

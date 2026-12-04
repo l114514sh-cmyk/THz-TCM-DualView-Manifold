@@ -1,14 +1,30 @@
-# Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices (`TIRG-THz`)
+# THz-ShieldNet V3 & TIRG-THz: Multi-Cohort Leakage-Free, Shift-Aware, and Conformal-Certified THz-TDS Chemometrics
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-green.svg)](https://www.python.org/)
-[![Validation: Pellet-Grouped Nested CV](https://img.shields.io/badge/Validation-Pellet--Grouped%20Nested%20CV-brightgreen.svg)](#reproducibility--verification)
+[![Validation: Object-Disjoint Group CV](https://img.shields.io/badge/Validation-Object--Disjoint%20Group%20CV-brightgreen.svg)](#reproducibility--verification)
 
-This repository contains the reproducible chemometric analysis pipeline, cached dual-channel Terahertz Time-Domain Spectroscopy (THz-TDS) datasets (0.22–1.04 THz), zero-simulation raw time-domain optical-path audits, forward optical physics & 2D Bruggeman EMA stress tests, pellet-grouped 10-seed double-nested cross-validation scripts, 500-permutation leakage audits, out-of-distribution (OOD) / conformal reliability evaluations, and 300 DPI publication figures accompanying our manuscript:
+This repository archives the reproducible chemometric pipelines, verified result JSON/NPZ caches, and 300-DPI publication figures spanning both **THz-ShieldNet V3** (4 laboratories, 6 pure THz-TDS cohorts) and **TIRG-THz V2.3**:
 
-> **Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices**  
+> **THz-ShieldNet V3: Leakage-Free, Shift-Aware, and Conformal-Certified Multi-Cohort Classification for Terahertz Time-Domain Spectroscopy**  
+> **TIRG-THz V2.3: Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices**  
 > Sihao Liu<sup>a</sup> (`liu3100853087@gmail.com`), Ziyuan Zhu<sup>a</sup>, Hongjun Xiang<sup>a</sup>, Wenjing Li<sup>a</sup>, Yin Shen<sup>a,\*</sup> (`shenyin285819016@126.com`, ORCID: `0000-0002-3221-7875`)  
 > *<sup>a</sup>Chongqing Medical University, Chongqing 400016, China*
+
+---
+
+## Key Highlights (THz-ShieldNet V3 — Multi-Lab 6-Cohort Audit)
+
+- **Multi-Laboratory Replicate & Pixel Leakage Audit**: Evaluates strict object-disjoint splits across 6 independent cohorts from 4 laboratories (`Astragali_Radix`, `Ziziphi_Spinosae_Semen`, `Gastrodia_elata`, RDG human kidney stones `DOI: 10.57745/4YV9ZZ`, Zenodo Luo 2026 polymers `DOI: 10.5281/zenodo.23941282`, and Mendeley 2026 ginseng `DOI: 10.17632/k4pjjjmgnr`). Exposes random-CV inflation from `+7.30%` (herbal pellets) up to `+24.11%` (kidney stones), `+33.90%` (polymer state shifts), and `+41.86%` (ginseng tablets).
+- **10-Seed & Cross-Cohort Generalization**: Unifies 5 strictly intra-sample physical and speech-cepstral views (`V_inv`, `V_diel`, `V_amp`, `V_cep`, `V_td`) with nested inner-CV band pruning, dual-metric (`L2-RBF` + `L1-Laplacian`) multi-kernel stacking (`6` diverse experts), and object-distribution fusion:
+  - **In-House 10-Seed Cross-Matrix Avg** (`50` folds/matrix): **`95.02%`** single-scan / **`97.05%`** pellet vote / **`97.57%`** object-fused (`p ≤ 2.5e-5` vs. V2.3 `Inv-Only`, clean gate `1.0000`).
+  - **Zenodo Luo 2026 Polymer Shifts**: `pre→pst` reaches **`100.0%`** scan & mounting; `pre→rdry` reaches **`95.17%`** scan and **`100.0%`** mounting.
+  - **RDG Kidney Stones (4-fold LOSO)**: **`90.96%`** pixel (`92.81%` Stack6) and **`93.75%`** (`15/16`) stone (`100.0%` stone via transferred Speech DCT Cepstrum + CMVN).
+- **Theorems 1–4 Stress Tests**:
+  - **Theorem 1 (`±30%` Raw-TD FFT Mismatch, `1.05–1.95 mm`)**: Unlabeled shift gate holds **`87.41%–98.51%`** scan (`90.0%–100.0%` pellet) where ungated models drop to `39.08%–53.65%`.
+  - **Theorem 2 (`PCA-Q` + James–Stein OS-TTA)**: Blocks **`100.0%`** of real adulterant Yunnan Dian-Zaoren scans (`AUROC = 0.998`) and cross-date Yan'an probes where discriminative `LDA T²` collapses (`0.3854` RDG / `0.6346` Luo).
+  - **Theorem 3 (`Group-CV+` Conformal)**: Achieves **`93.75%–100.0%`** finite-sample object coverage across all `6/6` cohorts at `α = 0.10`.
+  - **Theorem 4 (Cover–Hart Bounds & 100-Iter Group Y-Scrambling)**: Establishes out-of-group Cover–Hart Bayes limits + out-of-fold Fisher SNR, and confirms `p = 0.0099` across all 3 in-house matrices.
 
 ---
 
@@ -41,6 +57,12 @@ This repository contains the reproducible chemometric analysis pipeline, cached 
     │   ├── 酸枣仁/suanzaoren_fast_cache.npz
     │   └── 天麻/tianma_fast_cache.npz
     ├── 04_Python数据处理/
+    │   ├── run_v3_master_engine.py                    # THz-ShieldNet V3 6-cohort 10-seed benchmark, Theorems 1-4 & 100-iter Y-scrambling
+    │   ├── plot_v3_master_figures.py                  # Generates all 7 300 DPI V3 figures (.png + .pdf) in V3_Master/Figures/
+    │   ├── run_v3_cross_domain_transfer_arena.py      # 7 cross-domain method transfers (Speech DCT, NIR EPO, Vision SA/SHOT, Stack6, EEG, BCI)
+    │   ├── run_v3_math_breakthrough_opt.py            # V3 Theorems 1-4 prototype & FFT +/-20% verification
+    │   ├── run_v3_feasibility_pilot.py                # Multi-lab leakage audit & OOD/conformal pilot across 6 cohorts
+    │   ├── probe_public_and_local_datasets.py         # External public benchmark & local probe metadata audit
     │   ├── run_chemolab_v2_master.py                  # CHEMOLAB V2.1 master pipeline (3-seed CV, 500-perm, DL, OOD, Conformal)
     │   ├── run_chemolab_v21_physics_addendum.py       # Non-circular F1/F2/F2-S2 optical physics & measured DR(ω) correlation
     │   ├── run_chemolab_v22_review_addendum.py        # Equal-weight (w=1) ablation, detrended DR, External V2 ginseng reconciliation
@@ -49,6 +71,8 @@ This repository contains the reproducible chemometric analysis pipeline, cached 
     │   ├── run_unified_double_nested_all.py           # Archived V1 pipeline (retained for traceability)
     │   └── run_strict_leakage_audit.py                # Archived V1 leakage audit (retained for traceability)
     ├── 05_实验结果/
+    │   ├── V3_Master/                                 # V3_Master_Summary.json, V3_Plot_Data.npz, V3_Master_Report.md, Figures/ (Fig 1-7)
+    │   ├── V3_Pilot/                                  # Multi-lab probe, feasibility pilot, math opt & cross-domain transfer JSONs
     │   ├── CHEMOLAB_V2/
     │   │   ├── CHEMOLAB_V2_Master_Summary.json        # Machine-readable V2.1/V2.2/V2.3 benchmarks, audits & physics results
     │   │   └── CHEMOLAB_V2_Plot_Data.npz              # Cached plot arrays, Bruggeman grids, 10-seed traces & DR curves
@@ -88,4 +112,4 @@ python THz_TCM_Research/04_Python数据处理/plot_chemolab_v2_figures.py
 
 ## Data Availability & Citation
 
-The cached dual-channel THz-TDS spectra (`.npz`), `TIRG-THz` analysis scripts, V2.3 summary JSON/NPZ outputs, and all 12 300 DPI figures are publicly provided in this repository. External benchmark tablets are cited via their public Mendeley Data DOI (`https://doi.org/10.17632/hvbp5mdtxx.2`). Raw instrument `.xlsx` files were acquired by previous students in Yin Shen's research group and provided by Yin Shen (Chongqing Medical University) as part of a shared research resource; raw time-domain exports are available from the corresponding author upon reasonable request (**Yin Shen**, `shenyin285819016@126.com`).
+The cached dual-channel THz-TDS spectra (`.npz`), `TIRG-THz` analysis scripts, V2.3 summary JSON/NPZ outputs, and all 12 300 DPI figures are publicly provided in this repository. External benchmark tablets are cited via their public Mendeley Data DOI (`https://doi.org/10.17632/hvbp5mdtxx.2`). All in-house THz-TDS spectral data (including the raw instrument `.xlsx` exports) were provided by Yin Shen (Chongqing Medical University); raw time-domain exports are available from the corresponding author upon reasonable request (**Yin Shen**, `shenyin285819016@126.com`).
