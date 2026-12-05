@@ -1,15 +1,27 @@
-# THz-ShieldNet V3 & TIRG-THz: Multi-Cohort Leakage-Free, Shift-Aware, and Conformal-Certified THz-TDS Chemometrics
+# ISG-MKF (V4/V5), THz-ShieldNet V3 & TIRG-THz: Multi-Laboratory Leakage-Free, Single-Specimen Shift-Gated, and Conformal-Certified THz-TDS Chemometrics
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.12](https://img.shields.io/badge/Python-3.12-green.svg)](https://www.python.org/)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-green.svg)](https://www.python.org/)
 [![Validation: Object-Disjoint Group CV](https://img.shields.io/badge/Validation-Object--Disjoint%20Group%20CV-brightgreen.svg)](#reproducibility--verification)
 
-This repository archives the reproducible chemometric pipelines, verified result JSON/NPZ caches, and 300-DPI publication figures spanning both **THz-ShieldNet V3** (4 laboratories, 6 pure THz-TDS cohorts) and **TIRG-THz V2.3**:
+This repository archives the latest **ISG-MKF (V4/V5 — CHEMOLAB Submission)** reproducible pipelines, verified JSON/NPZ outputs, 300-DPI figures, and submission manuscripts, alongside archived **THz-ShieldNet V3** and **TIRG-THz V2.3** releases:
 
-> **THz-ShieldNet V3: Leakage-Free, Shift-Aware, and Conformal-Certified Multi-Cohort Classification for Terahertz Time-Domain Spectroscopy**  
-> **TIRG-THz V2.3: Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices**  
-> Sihao Liu<sup>a</sup> (`liu3100853087@gmail.com`), Ziyuan Zhu<sup>a</sup>, Hongjun Xiang<sup>a</sup>, Wenjing Li<sup>a</sup>, Yin Shen<sup>a,\*</sup> (`shenyin285819016@126.com`, ORCID: `0000-0002-3221-7875`)  
-> *<sup>a</sup>Chongqing Medical University, Chongqing 400016, China*
+> **ISG-MKF (V4/V5 — Latest CHEMOLAB Submission): Single-Specimen Shift-Gated Multi-Kernel Fusion for Robust Terahertz Time-Domain Spectral Classification Across Matrices**  
+> **THz-ShieldNet V3 (Archived): Leakage-Free, Shift-Aware, and Conformal-Certified Multi-Cohort Classification for Terahertz Time-Domain Spectroscopy**  
+> **TIRG-THz V2.3 (Archived): Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices**  
+> Sihao Liu<sup>a</sup> (`liu3100853087@gmail.com`, ORCID: `0009-0001-2758-1488`), Ziyuan Zhu<sup>a</sup> (`zzy2630816871@gmail.com`, ORCID: `0009-0005-1153-4926`), Hongjun Xiang<sup>a</sup> (`xhj2164618758@gmail.com`), Wenjing Li<sup>a</sup> (`2712950900@qq.com`), Yin Shen<sup>a,\*</sup> (`shenyin285819016@126.com`, ORCID: `0000-0002-3221-7875`)  
+> *<sup>a</sup>College of Artificial Intelligence Medicine, Chongqing Medical University, Chongqing 400016, China*
+
+---
+
+## Key Highlights (ISG-MKF V4/V5 — Latest CHEMOLAB Submission)
+
+- **Multi-Laboratory Leakage Audit (6,984 Spectra, 395 Objects, 4 Independent Laboratories)**: Same-classifier (`RBF-SVM`) object-grouped auditing across `Astragali Radix`, `Ziziphi Spinosae Semen`, `Gastrodia elata`, RDG kidney stones (`DOI: 10.57745/4YV9ZZ`), Zenodo Luo 2026 polymers (`DOI: 10.5281/zenodo.23941282`), and Mendeley 2026 ginseng (`DOI: 10.17632/k4pjjjmgnr`) removes up to `42.4%` scan-level inflation while 100-iteration group Y-scrambling (`p = 0.0099`) confirms true chemical signal.
+- **Minimax Cross-Matrix Three-View Fusion (`V_inv` + `V_diel` + `V_amp`)**: Combines first-order thickness-insensitive ratio `ρ_TF`, dielectric loss tangent / group index, and amplitude spectra (`3,580` `V_inv` channels evaluated safely in dual kernel space with specimen-level unsupervised ICC weighting):
+  - **10-Seed Herbal Benchmark**: Averages **`94.68%`** scan / **`96.64%`** pellet accuracy, outperforming `Reg-MLP` (`91.49%`), `PLS-DA` (`90.81%`), and `Random Forest` (`90.27%`), with statistically significant gain over standalone `V_inv` on `Gastrodia elata` (`p = 0.0253`).
+  - **Cross-Matrix Safety**: Reaches **`100.0%`** on `Zenodo Luo 2026` `pre→pst` (`83.33%` on `pre→rdry`, errors isolated to re-dried `PPO156_rdry`) and **`88.04%`** pixel (`87.50%` stone) on RDG kidney stones—avoiding the `−9.09%` drop incurred by standalone `V_inv`.
+- **Online Single-Specimen Inductive Gate (`batch_size = 1`)**: Isolates `10–20%` thickness-mismatched minority lots (**`81.44%–98.95%`** abnormal accuracy vs. `43.55%–79.10%` batch-mean gating) with zero dependence on test batches, and explains the `+20%` (`1.80 mm`) transition dip via the `1/d_in` (`0.25^2 / 0.167^2 ≈ 2.25`) squared-energy asymmetry.
+- **Nullspace OOD Detection & Stratified Offline JS-TTA / Group-CV+**: Across 21 drift-free within-lab OOD tasks, kernel `U_prob` (`0.8281–1.0000` AUROC) beats collapsed `LDA T²` (`0.1488–0.5269`) and per-class `DD-SIMCA` (`0.5625–1.0000`) on `Astragali`, `Ziziphi`, and `RDG Stones`. Joint `Q + U` filtering lifts 20% OOD rejection to **`22.5%–71.7%`** under physical `Δt_p` shifts (strictly stratified as an optional offline batch post-processor), and `Group-CV+` delivers **`93.75%–100.0%`** object coverage at `α = 0.10`.
 
 ---
 
@@ -57,7 +69,12 @@ This repository archives the reproducible chemometric pipelines, verified result
     │   ├── 酸枣仁/suanzaoren_fast_cache.npz
     │   └── 天麻/tianma_fast_cache.npz
     ├── 04_Python数据处理/
-    │   ├── run_v3_master_engine.py                    # THz-ShieldNet V3 6-cohort 10-seed benchmark, Theorems 1-4 & 100-iter Y-scrambling
+    │   ├── run_v4_lean_master.py                      # ISG-MKF (V4/V5) lean 6-cohort 10-seed benchmark, FFT ±30%, OOD & Group-CV+
+    │   ├── run_v41_audit_upgrades.py                  # Exact 6,984-spectrum audit, PLS-DA/RF/MLP baselines, aligned ablation & Joint Q+U TTA
+    │   ├── run_v5_ddsimca_patch.py                    # Per-class DD-SIMCA 21-class OOD benchmark update
+    │   ├── plot_v4_figures.py                         # Generates all 7 300 DPI ISG-MKF V4/V5 figures (.png + .pdf) in V4_Master/Figures/
+    │   ├── build_v4_submission_docx.py                # Builds EN/ZH/Bilingual manuscripts, Supplementary S1-S5, Cover Letter & Highlights with QA
+    │   ├── run_v3_master_engine.py                    # Archived THz-ShieldNet V3 master engine
     │   ├── plot_v3_master_figures.py                  # Generates all 7 300 DPI V3 figures (.png + .pdf) in V3_Master/Figures/
     │   ├── run_v3_cross_domain_transfer_arena.py      # 7 cross-domain method transfers (Speech DCT, NIR EPO, Vision SA/SHOT, Stack6, EEG, BCI)
     │   ├── run_v3_math_breakthrough_opt.py            # V3 Theorems 1-4 prototype & FFT +/-20% verification
@@ -71,6 +88,7 @@ This repository archives the reproducible chemometric pipelines, verified result
     │   ├── run_unified_double_nested_all.py           # Archived V1 pipeline (retained for traceability)
     │   └── run_strict_leakage_audit.py                # Archived V1 leakage audit (retained for traceability)
     ├── 05_实验结果/
+    │   ├── V4_Master/                                 # V4_Master_Summary.json, V41_Upgrades_Summary.json, V41_Physics_Plot_Data.npz, Figures/ (Fig 1-7)
     │   ├── V3_Master/                                 # V3_Master_Summary.json, V3_Plot_Data.npz, V3_Master_Report.md, Figures/ (Fig 1-7)
     │   ├── V3_Pilot/                                  # Multi-lab probe, feasibility pilot, math opt & cross-domain transfer JSONs
     │   ├── CHEMOLAB_V2/
@@ -78,6 +96,7 @@ This repository archives the reproducible chemometric pipelines, verified result
     │   │   └── CHEMOLAB_V2_Plot_Data.npz              # Cached plot arrays, Bruggeman grids, 10-seed traces & DR curves
     │   └── 模型结果/                                   # Archived V1 result summaries
     └── 06_论文写作/
+        ├── CHEMOLAB_V4_Submission/                    # Final EN/ZH/Bilingual DOCX, ZH Final MD, Supplementary S1-S5, Cover Letter & Highlights
         └── CHEMOLAB_V2_Figures/                       # All 12 300 DPI V2.3 figures (Scheme 1, Fig 1–8, S1–S3)
 ```
 
@@ -97,7 +116,14 @@ pip install torch openpyxl
 # and extract the CSV files into:
 # THz_TCM_Research/01_原始实验数据/External_Ginseng_Mendeley/Dataset/
 
-# 3. Run V2.1–V2.3 computational pipelines sequentially
+# 3. Run ISG-MKF (V4/V5) reproducible suite, figures, and manuscript builder
+python THz_TCM_Research/04_Python数据处理/run_v4_lean_master.py
+python THz_TCM_Research/04_Python数据处理/run_v41_audit_upgrades.py
+python THz_TCM_Research/04_Python数据处理/run_v5_ddsimca_patch.py
+python THz_TCM_Research/04_Python数据处理/plot_v4_figures.py
+python THz_TCM_Research/04_Python数据处理/build_v4_submission_docx.py
+
+# 4. (Archived) Run V2.1–V2.3 computational pipelines sequentially
 python THz_TCM_Research/04_Python数据处理/run_chemolab_v2_master.py
 python THz_TCM_Research/04_Python数据处理/run_chemolab_v21_physics_addendum.py
 python THz_TCM_Research/04_Python数据处理/run_chemolab_v22_review_addendum.py

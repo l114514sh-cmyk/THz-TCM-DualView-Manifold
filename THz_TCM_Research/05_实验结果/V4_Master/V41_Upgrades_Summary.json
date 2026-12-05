@@ -1,0 +1,1882 @@
+{
+  "accounting": {
+    "Astragali_Radix": {
+      "qc_scans": 397,
+      "pellets": 80,
+      "dt_p_min_ps": 3.91,
+      "dt_p_max_ps": 5.02,
+      "dt_p_rel_spread_pct": 24.7,
+      "d_est_min_mm": 1.43,
+      "d_est_max_mm": 1.46
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "qc_scans": 499,
+      "pellets": 100,
+      "dt_p_min_ps": 6.09,
+      "dt_p_max_ps": 7.46,
+      "dt_p_rel_spread_pct": 20.0,
+      "d_est_min_mm": 1.47,
+      "d_est_max_mm": 1.48
+    },
+    "Gastrodia_elata": {
+      "qc_scans": 404,
+      "pellets": 82,
+      "dt_p_min_ps": 3.95,
+      "dt_p_max_ps": 5.1,
+      "dt_p_rel_spread_pct": 26.0,
+      "d_est_min_mm": 1.45,
+      "d_est_max_mm": 1.47
+    },
+    "totals": {
+      "inhouse_qc_scans": 1300,
+      "inhouse_raw_scans": 1308,
+      "inhouse_pellets": 262,
+      "point_qc_scans_5cohorts": 3312,
+      "point_raw_scans_5cohorts": 3320,
+      "rdg_pixels": 3672,
+      "rdg_stones": 16,
+      "all_evaluated_spectra": 6984,
+      "all_raw_spectra": 6992,
+      "total_specimens": 395
+    }
+  },
+  "clean_leakage_audit": {
+    "Astragali_Radix": {
+      "random_scan_acc": 80.6,
+      "grouped_scan_acc": 76.32,
+      "inflation_pct": 4.28
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "random_scan_acc": 84.57,
+      "grouped_scan_acc": 78.56,
+      "inflation_pct": 6.01
+    },
+    "Gastrodia_elata": {
+      "random_scan_acc": 98.51,
+      "grouped_scan_acc": 95.79,
+      "inflation_pct": 2.72
+    },
+    "RDG_KidneyStones": {
+      "random_scan_acc": 99.95,
+      "grouped_scan_acc": 88.67,
+      "inflation_pct": 11.28
+    },
+    "Luo_2026_PreStateOnly": {
+      "random_scan_acc": 100.0,
+      "grouped_scan_acc": 100.0,
+      "inflation_pct": 0.0
+    },
+    "Mendeley_2026": {
+      "random_scan_acc": 100.0,
+      "grouped_scan_acc": 57.56,
+      "inflation_pct": 42.44
+    }
+  },
+  "external_baselines_inhouse_10seed": {
+    "Astragali_Radix": {
+      "PLS_DA": {
+        "scan_mean": 83.63,
+        "scan_sd": 1.55,
+        "pellet_mean": 90.25,
+        "pellet_sd": 2.49,
+        "macro_f1_mean": 83.67
+      },
+      "Random_Forest": {
+        "scan_mean": 83.73,
+        "scan_sd": 1.12,
+        "pellet_mean": 88.62,
+        "pellet_sd": 1.31,
+        "macro_f1_mean": 83.85
+      },
+      "Reg_MLP": {
+        "scan_mean": 84.74,
+        "scan_sd": 0.91,
+        "pellet_mean": 91.12,
+        "pellet_sd": 2.05,
+        "macro_f1_mean": 84.75
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "PLS_DA": {
+        "scan_mean": 91.52,
+        "scan_sd": 0.87,
+        "pellet_mean": 96.9,
+        "pellet_sd": 1.3,
+        "macro_f1_mean": 91.53
+      },
+      "Random_Forest": {
+        "scan_mean": 89.74,
+        "scan_sd": 0.61,
+        "pellet_mean": 93.0,
+        "pellet_sd": 0.89,
+        "macro_f1_mean": 89.75
+      },
+      "Reg_MLP": {
+        "scan_mean": 92.27,
+        "scan_sd": 1.09,
+        "pellet_mean": 97.1,
+        "pellet_sd": 2.26,
+        "macro_f1_mean": 92.26
+      }
+    },
+    "Gastrodia_elata": {
+      "PLS_DA": {
+        "scan_mean": 97.28,
+        "scan_sd": 0.67,
+        "pellet_mean": 98.9,
+        "pellet_sd": 1.15,
+        "macro_f1_mean": 97.27
+      },
+      "Random_Forest": {
+        "scan_mean": 97.35,
+        "scan_sd": 0.95,
+        "pellet_mean": 99.51,
+        "pellet_sd": 0.98,
+        "macro_f1_mean": 97.35
+      },
+      "Reg_MLP": {
+        "scan_mean": 97.47,
+        "scan_sd": 0.94,
+        "pellet_mean": 98.78,
+        "pellet_sd": 1.22,
+        "macro_f1_mean": 97.48
+      }
+    },
+    "cross_matrix_avg": {
+      "PLS_DA": {
+        "scan_mean": 90.81,
+        "pellet_mean": 95.35
+      },
+      "Random_Forest": {
+        "scan_mean": 90.27,
+        "pellet_mean": 93.71
+      },
+      "Reg_MLP": {
+        "scan_mean": 91.49,
+        "pellet_mean": 95.67
+      }
+    }
+  },
+  "external_baselines_public_and_fills": {
+    "RDG_KidneyStones": {
+      "V_inv_stone": 75.0,
+      "MKF_Ungated_stone": 87.5,
+      "PLS_DA_pixel": 85.46,
+      "PLS_DA_stone": 100.0,
+      "RF_pixel": 78.3,
+      "RF_stone": 75.0,
+      "MLP_pixel": 89.38,
+      "MLP_stone": 87.5
+    },
+    "Zenodo_Luo2026": {
+      "pre_to_pst": {
+        "Raw_mount": 66.67,
+        "V_inv_mount": 100.0,
+        "MKF_Ungated_mount": 100.0,
+        "PLS_DA_scan": 100.0,
+        "PLS_DA_mount": 100.0,
+        "RF_scan": 100.0,
+        "RF_mount": 100.0,
+        "MLP_scan": 100.0,
+        "MLP_mount": 100.0
+      },
+      "pre_to_rdry": {
+        "Raw_mount": 83.33,
+        "V_inv_mount": 83.33,
+        "MKF_Ungated_mount": 83.33,
+        "PLS_DA_scan": 68.67,
+        "PLS_DA_mount": 66.67,
+        "RF_scan": 100.0,
+        "RF_mount": 100.0,
+        "MLP_scan": 83.33,
+        "MLP_mount": 83.33
+      }
+    },
+    "Mendeley_2026": {
+      "V_inv_tablet": 48.84,
+      "MKF_Ungated_scan": 49.42,
+      "MKF_Ungated_tablet": 48.84,
+      "PLS_DA_scan": 44.19,
+      "PLS_DA_tablet": 41.86,
+      "RF_scan": 52.33,
+      "RF_tablet": 51.16,
+      "MLP_scan": 48.26,
+      "MLP_tablet": 48.84
+    }
+  },
+  "aligned_10seed_4step_ablation": {
+    "Astragali_Radix": {
+      "1_Vamp": {
+        "scan_mean": 74.86,
+        "scan_sd": 1.07,
+        "pellet_mean": 84.38,
+        "pellet_sd": 1.28
+      },
+      "2_Vamp_plus_Vinv": {
+        "scan_mean": 86.93,
+        "scan_sd": 0.6,
+        "pellet_mean": 91.12,
+        "pellet_sd": 0.88
+      },
+      "3_3View_plus_Prune": {
+        "scan_mean": 88.01,
+        "scan_sd": 1.09,
+        "pellet_mean": 91.12,
+        "pellet_sd": 1.81
+      },
+      "4_ISG_MKF": {
+        "scan_mean": 88.74,
+        "scan_sd": 1.11,
+        "scan_ci95": 0.73,
+        "pellet_mean": 92.0,
+        "pellet_sd": 1.0,
+        "macro_f1_mean": 88.76
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "1_Vamp": {
+        "scan_mean": 80.02,
+        "scan_sd": 0.94,
+        "pellet_mean": 85.8,
+        "pellet_sd": 1.33
+      },
+      "2_Vamp_plus_Vinv": {
+        "scan_mean": 93.87,
+        "scan_sd": 0.53,
+        "pellet_mean": 97.6,
+        "pellet_sd": 1.02
+      },
+      "3_3View_plus_Prune": {
+        "scan_mean": 96.07,
+        "scan_sd": 0.48,
+        "pellet_mean": 98.2,
+        "pellet_sd": 0.87
+      },
+      "4_ISG_MKF": {
+        "scan_mean": 96.77,
+        "scan_sd": 0.49,
+        "scan_ci95": 0.32,
+        "pellet_mean": 98.4,
+        "pellet_sd": 0.49,
+        "macro_f1_mean": 96.78
+      }
+    },
+    "Gastrodia_elata": {
+      "1_Vamp": {
+        "scan_mean": 95.49,
+        "scan_sd": 1.07,
+        "pellet_mean": 97.44,
+        "pellet_sd": 1.27
+      },
+      "2_Vamp_plus_Vinv": {
+        "scan_mean": 97.35,
+        "scan_sd": 0.6,
+        "pellet_mean": 99.15,
+        "pellet_sd": 0.95
+      },
+      "3_3View_plus_Prune": {
+        "scan_mean": 98.14,
+        "scan_sd": 0.69,
+        "pellet_mean": 99.51,
+        "pellet_sd": 0.98
+      },
+      "4_ISG_MKF": {
+        "scan_mean": 98.54,
+        "scan_sd": 0.73,
+        "scan_ci95": 0.48,
+        "pellet_mean": 99.51,
+        "pellet_sd": 0.98,
+        "macro_f1_mean": 98.54
+      }
+    },
+    "RDG_KidneyStones": {
+      "1_Vamp": {
+        "scan_mean": 88.07,
+        "pellet_mean": 93.75
+      },
+      "2_Vamp_plus_Vinv": {
+        "scan_mean": 86.71,
+        "pellet_mean": 87.5
+      },
+      "3_3View_plus_Prune": {
+        "scan_mean": 85.68,
+        "pellet_mean": 87.5
+      },
+      "4_ISG_MKF": {
+        "scan_mean": 88.04,
+        "pellet_mean": 87.5
+      }
+    }
+  },
+  "expanded_within_lab_ood_21": {
+    "Astragali_Radix": {
+      "lab": "Astragali_Radix",
+      "n_withheld_classes": 4,
+      "mean_AUROC": {
+        "LDA_T2": 0.5269,
+        "DD_SIMCA": 0.7375,
+        "PLS_T2Q": 0.6297,
+        "PCA_Q": 0.6838,
+        "U_prob": 0.8591,
+        "DD_SIMCA_GlobalPCA": 0.6855
+      },
+      "per_class": {
+        "Datong (SX)": {
+          "LDA_T2": 0.3119,
+          "DD_SIMCA": 0.7833,
+          "PLS_T2Q": 0.7024,
+          "PCA_Q": 0.7786,
+          "U_prob": 0.9595,
+          "DD_SIMCA_GlobalPCA": 0.7881
+        },
+        "Gansu (GS)": {
+          "LDA_T2": 0.8575,
+          "DD_SIMCA": 0.79,
+          "PLS_T2Q": 0.82,
+          "PCA_Q": 0.6575,
+          "U_prob": 0.7975,
+          "DD_SIMCA_GlobalPCA": 0.6675
+        },
+        "Guyang (IM)": {
+          "LDA_T2": 0.2957,
+          "DD_SIMCA": 0.7343,
+          "PLS_T2Q": 0.4987,
+          "PCA_Q": 0.6717,
+          "U_prob": 0.8396,
+          "DD_SIMCA_GlobalPCA": 0.6591
+        },
+        "Qujing (YN)": {
+          "LDA_T2": 0.6425,
+          "DD_SIMCA": 0.6425,
+          "PLS_T2Q": 0.4975,
+          "PCA_Q": 0.6275,
+          "U_prob": 0.84,
+          "DD_SIMCA_GlobalPCA": 0.6275
+        }
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "lab": "Ziziphi_Spinosae_Semen",
+      "n_withheld_classes": 5,
+      "mean_AUROC": {
+        "LDA_T2": 0.4889,
+        "DD_SIMCA": 0.8274,
+        "PLS_T2Q": 0.6444,
+        "PCA_Q": 0.6819,
+        "U_prob": 0.883,
+        "DD_SIMCA_GlobalPCA": 0.6789
+      },
+      "per_class": {
+        "Boxed (HB)": {
+          "LDA_T2": 0.1667,
+          "DD_SIMCA": 0.9148,
+          "PLS_T2Q": 0.537,
+          "PCA_Q": 0.6556,
+          "U_prob": 0.9611,
+          "DD_SIMCA_GlobalPCA": 0.6556
+        },
+        "Bulk-50g": {
+          "LDA_T2": 0.95,
+          "DD_SIMCA": 0.9944,
+          "PLS_T2Q": 0.9611,
+          "PCA_Q": 0.9648,
+          "U_prob": 0.8556,
+          "DD_SIMCA_GlobalPCA": 0.9722
+        },
+        "Bulk-Bag": {
+          "LDA_T2": 0.3,
+          "DD_SIMCA": 0.3889,
+          "PLS_T2Q": 0.4593,
+          "PCA_Q": 0.4463,
+          "U_prob": 0.8833,
+          "DD_SIMCA_GlobalPCA": 0.4222
+        },
+        "SJZ/BZ": {
+          "LDA_T2": 0.4333,
+          "DD_SIMCA": 0.8593,
+          "PLS_T2Q": 0.3444,
+          "PCA_Q": 0.4204,
+          "U_prob": 0.8667,
+          "DD_SIMCA_GlobalPCA": 0.4241
+        },
+        "Tongrentang (AH)": {
+          "LDA_T2": 0.5944,
+          "DD_SIMCA": 0.9796,
+          "PLS_T2Q": 0.9204,
+          "PCA_Q": 0.9222,
+          "U_prob": 0.8481,
+          "DD_SIMCA_GlobalPCA": 0.9204
+        }
+      }
+    },
+    "Gastrodia_elata": {
+      "lab": "Gastrodia_elata",
+      "n_withheld_classes": 4,
+      "mean_AUROC": {
+        "LDA_T2": 0.3606,
+        "DD_SIMCA": 0.9426,
+        "PLS_T2Q": 0.9189,
+        "PCA_Q": 0.9215,
+        "U_prob": 0.8394,
+        "DD_SIMCA_GlobalPCA": 0.9161
+      },
+      "per_class": {
+        "Bozhou (AH)": {
+          "LDA_T2": 0.3605,
+          "DD_SIMCA": 0.9184,
+          "PLS_T2Q": 0.8685,
+          "PCA_Q": 0.8934,
+          "U_prob": 0.805,
+          "DD_SIMCA_GlobalPCA": 0.898
+        },
+        "Changbai (JL)": {
+          "LDA_T2": 0.0771,
+          "DD_SIMCA": 0.9546,
+          "PLS_T2Q": 0.9524,
+          "PCA_Q": 0.9546,
+          "U_prob": 0.9955,
+          "DD_SIMCA_GlobalPCA": 0.9546
+        },
+        "Leishan (GZ)": {
+          "LDA_T2": 0.6238,
+          "DD_SIMCA": 1.0,
+          "PLS_T2Q": 1.0,
+          "PCA_Q": 1.0,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 1.0
+        },
+        "Yunnan (YN)": {
+          "LDA_T2": 0.381,
+          "DD_SIMCA": 0.8976,
+          "PLS_T2Q": 0.8548,
+          "PCA_Q": 0.8381,
+          "U_prob": 0.5571,
+          "DD_SIMCA_GlobalPCA": 0.8119
+        }
+      }
+    },
+    "RDG_KidneyStones": {
+      "lab": "RDG_KidneyStones",
+      "n_withheld_classes": 4,
+      "mean_AUROC": {
+        "LDA_T2": 0.1719,
+        "DD_SIMCA": 0.5625,
+        "PLS_T2Q": 0.5781,
+        "PCA_Q": 0.5938,
+        "U_prob": 0.8281,
+        "DD_SIMCA_GlobalPCA": 0.6094
+      },
+      "per_class": {
+        "Type_1a": {
+          "LDA_T2": 0.3125,
+          "DD_SIMCA": 0.625,
+          "PLS_T2Q": 0.5,
+          "PCA_Q": 0.625,
+          "U_prob": 0.5,
+          "DD_SIMCA_GlobalPCA": 0.625
+        },
+        "Type_3a": {
+          "LDA_T2": 0.125,
+          "DD_SIMCA": 0.625,
+          "PLS_T2Q": 0.8125,
+          "PCA_Q": 0.5,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 0.75
+        },
+        "Type_4c": {
+          "LDA_T2": 0.25,
+          "DD_SIMCA": 0.5625,
+          "PLS_T2Q": 0.5,
+          "PCA_Q": 0.75,
+          "U_prob": 0.8125,
+          "DD_SIMCA_GlobalPCA": 0.5625
+        },
+        "Type_5a": {
+          "LDA_T2": 0.0,
+          "DD_SIMCA": 0.4375,
+          "PLS_T2Q": 0.5,
+          "PCA_Q": 0.5,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 0.5
+        }
+      }
+    },
+    "Zenodo_Luo2026": {
+      "lab": "Zenodo_Luo2026",
+      "n_withheld_classes": 4,
+      "mean_AUROC": {
+        "LDA_T2": 0.1488,
+        "DD_SIMCA": 1.0,
+        "PLS_T2Q": 0.9272,
+        "PCA_Q": 0.9932,
+        "U_prob": 1.0,
+        "DD_SIMCA_GlobalPCA": 0.9957
+      },
+      "per_class": {
+        "PEEK": {
+          "LDA_T2": 0.1103,
+          "DD_SIMCA": 1.0,
+          "PLS_T2Q": 0.7966,
+          "PCA_Q": 0.973,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 0.9828
+        },
+        "PES": {
+          "LDA_T2": 0.1373,
+          "DD_SIMCA": 1.0,
+          "PLS_T2Q": 0.9951,
+          "PCA_Q": 1.0,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 1.0
+        },
+        "PPO": {
+          "LDA_T2": 0.119,
+          "DD_SIMCA": 1.0,
+          "PLS_T2Q": 0.9921,
+          "PCA_Q": 1.0,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 1.0
+        },
+        "PTFE": {
+          "LDA_T2": 0.2286,
+          "DD_SIMCA": 1.0,
+          "PLS_T2Q": 0.925,
+          "PCA_Q": 1.0,
+          "U_prob": 1.0,
+          "DD_SIMCA_GlobalPCA": 1.0
+        }
+      }
+    }
+  },
+  "suite3b_joint_qu_tta": {
+    "Astragali_Radix": {
+      "ood_0pct": {
+        "ID_Frozen": 84.66,
+        "ID_Naive_Full_TTA": 86.56,
+        "ID_BatchMedian_TTA": 86.45,
+        "ID_PCAQ_JSTTA": 87.18,
+        "ID_Joint_QU_JSTTA": 87.92,
+        "ID_Pass_Q_pct": 94.9,
+        "ID_Pass_QU_pct": 87.2,
+        "OOD_Reject_Q_pct": null,
+        "OOD_Reject_QU_pct": null
+      },
+      "ood_10pct": {
+        "ID_Frozen": 84.66,
+        "ID_Naive_Full_TTA": 87.09,
+        "ID_BatchMedian_TTA": 87.51,
+        "ID_PCAQ_JSTTA": 88.45,
+        "ID_Joint_QU_JSTTA": 88.55,
+        "ID_Pass_Q_pct": 94.9,
+        "ID_Pass_QU_pct": 87.2,
+        "OOD_Reject_Q_pct": 0.0,
+        "OOD_Reject_QU_pct": 25.0
+      },
+      "ood_20pct": {
+        "ID_Frozen": 84.66,
+        "ID_Naive_Full_TTA": 86.56,
+        "ID_BatchMedian_TTA": 86.35,
+        "ID_PCAQ_JSTTA": 87.19,
+        "ID_Joint_QU_JSTTA": 87.29,
+        "ID_Pass_Q_pct": 94.9,
+        "ID_Pass_QU_pct": 87.2,
+        "OOD_Reject_Q_pct": 0.0,
+        "OOD_Reject_QU_pct": 22.5
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "ood_0pct": {
+        "ID_Frozen": 87.6,
+        "ID_Naive_Full_TTA": 92.16,
+        "ID_BatchMedian_TTA": 91.98,
+        "ID_PCAQ_JSTTA": 92.1,
+        "ID_Joint_QU_JSTTA": 93.29,
+        "ID_Pass_Q_pct": 97.5,
+        "ID_Pass_QU_pct": 73.4,
+        "OOD_Reject_Q_pct": null,
+        "OOD_Reject_QU_pct": null
+      },
+      "ood_10pct": {
+        "ID_Frozen": 87.6,
+        "ID_Naive_Full_TTA": 92.16,
+        "ID_BatchMedian_TTA": 91.72,
+        "ID_PCAQ_JSTTA": 92.1,
+        "ID_Joint_QU_JSTTA": 93.04,
+        "ID_Pass_Q_pct": 97.5,
+        "ID_Pass_QU_pct": 73.4,
+        "OOD_Reject_Q_pct": 13.3,
+        "OOD_Reject_QU_pct": 56.2
+      },
+      "ood_20pct": {
+        "ID_Frozen": 87.6,
+        "ID_Naive_Full_TTA": 91.53,
+        "ID_BatchMedian_TTA": 91.47,
+        "ID_PCAQ_JSTTA": 91.91,
+        "ID_Joint_QU_JSTTA": 93.29,
+        "ID_Pass_Q_pct": 97.5,
+        "ID_Pass_QU_pct": 73.4,
+        "OOD_Reject_Q_pct": 5.0,
+        "OOD_Reject_QU_pct": 71.7
+      }
+    },
+    "Gastrodia_elata": {
+      "ood_0pct": {
+        "ID_Frozen": 96.81,
+        "ID_Naive_Full_TTA": 96.39,
+        "ID_BatchMedian_TTA": 96.39,
+        "ID_PCAQ_JSTTA": 96.49,
+        "ID_Joint_QU_JSTTA": 96.49,
+        "ID_Pass_Q_pct": 96.3,
+        "ID_Pass_QU_pct": 89.0,
+        "OOD_Reject_Q_pct": null,
+        "OOD_Reject_QU_pct": null
+      },
+      "ood_10pct": {
+        "ID_Frozen": 96.81,
+        "ID_Naive_Full_TTA": 96.28,
+        "ID_BatchMedian_TTA": 96.39,
+        "ID_PCAQ_JSTTA": 96.6,
+        "ID_Joint_QU_JSTTA": 96.6,
+        "ID_Pass_Q_pct": 96.3,
+        "ID_Pass_QU_pct": 89.0,
+        "OOD_Reject_Q_pct": 31.2,
+        "OOD_Reject_QU_pct": 56.2
+      },
+      "ood_20pct": {
+        "ID_Frozen": 96.81,
+        "ID_Naive_Full_TTA": 95.85,
+        "ID_BatchMedian_TTA": 95.96,
+        "ID_PCAQ_JSTTA": 96.81,
+        "ID_Joint_QU_JSTTA": 96.7,
+        "ID_Pass_Q_pct": 96.3,
+        "ID_Pass_QU_pct": 89.0,
+        "OOD_Reject_Q_pct": 27.5,
+        "OOD_Reject_QU_pct": 52.5
+      }
+    }
+  },
+  "gate_sensitivity_sweep": {
+    "Astragali_Radix": {
+      "eta_2_tm_1.00": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 82.62,
+        "acc_180_bs1": 67.51,
+        "worst_obj": 79.35,
+        "worst_bs1": 67.51,
+        "mean_obj": 86.07,
+        "mean_bs1": 82.12,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          82.62,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          87.41,
+          82.87,
+          89.92,
+          79.35,
+          67.51,
+          78.34
+        ]
+      },
+      "eta_4_tm_1.00": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 85.14,
+        "acc_180_bs1": 68.77,
+        "worst_obj": 79.09,
+        "worst_bs1": 68.77,
+        "mean_obj": 86.43,
+        "mean_bs1": 82.4,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.09,
+          85.14,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          87.41,
+          82.87,
+          89.92,
+          79.35,
+          68.77,
+          79.09
+        ]
+      },
+      "eta_6_tm_1.00": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 86.15,
+        "acc_180_bs1": 69.02,
+        "worst_obj": 79.09,
+        "worst_bs1": 69.02,
+        "mean_obj": 86.58,
+        "mean_bs1": 82.55,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.09,
+          86.15,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          87.66,
+          82.87,
+          89.92,
+          79.35,
+          69.02,
+          79.6
+        ]
+      },
+      "eta_10_tm_1.00": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 86.4,
+        "acc_180_bs1": 69.02,
+        "worst_obj": 79.09,
+        "worst_bs1": 69.02,
+        "mean_obj": 86.61,
+        "mean_bs1": 82.62,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.09,
+          86.4,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          87.66,
+          82.87,
+          89.92,
+          79.6,
+          69.02,
+          79.85
+        ]
+      },
+      "eta_15_tm_1.00": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 86.4,
+        "acc_180_bs1": 69.02,
+        "worst_obj": 79.09,
+        "worst_bs1": 69.02,
+        "mean_obj": 86.61,
+        "mean_bs1": 82.58,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.09,
+          86.4,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          87.41,
+          82.87,
+          89.92,
+          79.6,
+          69.02,
+          79.85
+        ]
+      },
+      "eta_2_tm_1.10": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 79.35,
+        "acc_180_bs1": 64.99,
+        "worst_obj": 79.35,
+        "worst_bs1": 64.99,
+        "mean_obj": 85.61,
+        "mean_bs1": 81.11,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          79.35,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          85.89,
+          82.87,
+          89.92,
+          79.35,
+          64.99,
+          75.31
+        ]
+      },
+      "eta_4_tm_1.10": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 80.6,
+        "acc_180_bs1": 65.24,
+        "worst_obj": 79.35,
+        "worst_bs1": 65.24,
+        "mean_obj": 85.78,
+        "mean_bs1": 81.29,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          80.6,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          86.65,
+          82.62,
+          89.92,
+          79.35,
+          65.24,
+          75.82
+        ]
+      },
+      "eta_6_tm_1.10": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 80.6,
+        "acc_180_bs1": 65.99,
+        "worst_obj": 79.35,
+        "worst_bs1": 65.99,
+        "mean_obj": 85.78,
+        "mean_bs1": 81.47,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          80.6,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          86.65,
+          82.62,
+          89.92,
+          79.35,
+          65.99,
+          76.32
+        ]
+      },
+      "eta_10_tm_1.10": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 82.37,
+        "acc_180_bs1": 66.25,
+        "worst_obj": 79.35,
+        "worst_bs1": 66.25,
+        "mean_obj": 86.07,
+        "mean_bs1": 81.5,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.35,
+          82.37,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          86.65,
+          82.62,
+          89.92,
+          79.35,
+          66.25,
+          76.32
+        ]
+      },
+      "eta_15_tm_1.10": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 82.87,
+        "acc_180_bs1": 66.25,
+        "worst_obj": 79.35,
+        "worst_bs1": 66.25,
+        "mean_obj": 86.15,
+        "mean_bs1": 81.54,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.89,
+          89.92,
+          79.35,
+          82.87,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          86.65,
+          82.62,
+          89.92,
+          79.35,
+          66.25,
+          76.57
+        ]
+      },
+      "eta_2_tm_1.25": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 77.83,
+        "acc_180_bs1": 61.96,
+        "worst_obj": 77.83,
+        "worst_bs1": 61.96,
+        "mean_obj": 85.28,
+        "mean_bs1": 79.7,
+        "curve_obj": [
+          89.42,
+          88.41,
+          83.88,
+          89.92,
+          79.35,
+          77.83,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          84.13,
+          82.87,
+          89.92,
+          79.35,
+          61.96,
+          70.28
+        ]
+      },
+      "eta_4_tm_1.25": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 77.58,
+        "acc_180_bs1": 62.47,
+        "worst_obj": 77.58,
+        "worst_bs1": 62.47,
+        "mean_obj": 85.32,
+        "mean_bs1": 79.92,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.38,
+          89.92,
+          79.35,
+          77.58,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          84.13,
+          82.87,
+          89.92,
+          79.35,
+          62.47,
+          71.28
+        ]
+      },
+      "eta_6_tm_1.25": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 77.58,
+        "acc_180_bs1": 62.22,
+        "worst_obj": 77.58,
+        "worst_bs1": 62.22,
+        "mean_obj": 85.32,
+        "mean_bs1": 79.85,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.38,
+          89.92,
+          79.35,
+          77.58,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          84.13,
+          82.87,
+          89.92,
+          79.35,
+          62.22,
+          71.03
+        ]
+      },
+      "eta_10_tm_1.25": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 78.34,
+        "acc_180_bs1": 62.22,
+        "worst_obj": 78.34,
+        "worst_bs1": 62.22,
+        "mean_obj": 85.46,
+        "mean_bs1": 79.96,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          78.34,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          84.13,
+          82.87,
+          89.92,
+          79.35,
+          62.22,
+          71.79
+        ]
+      },
+      "eta_15_tm_1.25": {
+        "acc_150_clean": 89.92,
+        "acc_180_obj": 78.34,
+        "acc_180_bs1": 62.22,
+        "worst_obj": 78.34,
+        "worst_bs1": 62.22,
+        "mean_obj": 85.46,
+        "mean_bs1": 80.06,
+        "curve_obj": [
+          89.42,
+          88.41,
+          84.63,
+          89.92,
+          79.35,
+          78.34,
+          88.16
+        ],
+        "curve_bs1": [
+          89.42,
+          84.63,
+          82.87,
+          89.92,
+          79.35,
+          62.22,
+          72.04
+        ]
+      }
+    },
+    "Ziziphi_Spinosae_Semen": {
+      "eta_2_tm_1.00": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 81.96,
+        "acc_180_bs1": 78.16,
+        "worst_obj": 81.96,
+        "worst_bs1": 78.16,
+        "mean_obj": 90.09,
+        "mean_bs1": 89.35,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.37,
+          95.39,
+          85.37,
+          81.96,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.39,
+          83.57,
+          95.39,
+          84.37,
+          78.16,
+          93.79
+        ]
+      },
+      "eta_4_tm_1.00": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 85.77,
+        "acc_180_bs1": 80.16,
+        "worst_obj": 83.37,
+        "worst_bs1": 80.16,
+        "mean_obj": 90.64,
+        "mean_bs1": 89.78,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.37,
+          95.39,
+          85.37,
+          85.77,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.59,
+          83.77,
+          95.59,
+          84.57,
+          80.16,
+          93.99
+        ]
+      },
+      "eta_6_tm_1.00": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 86.77,
+        "acc_180_bs1": 80.76,
+        "worst_obj": 83.37,
+        "worst_bs1": 80.76,
+        "mean_obj": 90.78,
+        "mean_bs1": 89.87,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.37,
+          95.39,
+          85.37,
+          86.77,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.59,
+          83.77,
+          95.59,
+          84.57,
+          80.76,
+          93.99
+        ]
+      },
+      "eta_10_tm_1.00": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 87.37,
+        "acc_180_bs1": 81.56,
+        "worst_obj": 83.37,
+        "worst_bs1": 81.56,
+        "mean_obj": 90.87,
+        "mean_bs1": 90.01,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.37,
+          95.39,
+          85.37,
+          87.37,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.59,
+          83.97,
+          95.59,
+          84.57,
+          81.56,
+          93.99
+        ]
+      },
+      "eta_15_tm_1.00": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 87.37,
+        "acc_180_bs1": 81.56,
+        "worst_obj": 83.37,
+        "worst_bs1": 81.56,
+        "mean_obj": 90.87,
+        "mean_bs1": 90.07,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.37,
+          95.39,
+          85.37,
+          87.37,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.59,
+          84.17,
+          95.59,
+          84.57,
+          81.56,
+          94.19
+        ]
+      },
+      "eta_2_tm_1.10": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 79.56,
+        "acc_180_bs1": 76.35,
+        "worst_obj": 79.56,
+        "worst_bs1": 76.35,
+        "mean_obj": 89.69,
+        "mean_bs1": 88.98,
+        "curve_obj": [
+          94.79,
+          95.39,
+          83.57,
+          95.39,
+          84.97,
+          79.56,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.99,
+          83.57,
+          95.39,
+          84.37,
+          76.35,
+          93.39
+        ]
+      },
+      "eta_4_tm_1.10": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 83.17,
+        "acc_180_bs1": 77.76,
+        "worst_obj": 83.17,
+        "worst_bs1": 77.76,
+        "mean_obj": 90.24,
+        "mean_bs1": 89.27,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          85.37,
+          83.17,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.39,
+          83.57,
+          95.39,
+          84.37,
+          77.76,
+          93.59
+        ]
+      },
+      "eta_6_tm_1.10": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 83.37,
+        "acc_180_bs1": 78.56,
+        "worst_obj": 83.17,
+        "worst_bs1": 78.56,
+        "mean_obj": 90.27,
+        "mean_bs1": 89.41,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          85.37,
+          83.37,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.39,
+          83.37,
+          95.59,
+          84.37,
+          78.56,
+          93.79
+        ]
+      },
+      "eta_10_tm_1.10": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 84.37,
+        "acc_180_bs1": 79.76,
+        "worst_obj": 83.17,
+        "worst_bs1": 79.76,
+        "mean_obj": 90.41,
+        "mean_bs1": 89.61,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          85.37,
+          84.37,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.39,
+          83.37,
+          95.59,
+          84.57,
+          79.76,
+          93.79
+        ]
+      },
+      "eta_15_tm_1.10": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 85.57,
+        "acc_180_bs1": 80.16,
+        "worst_obj": 83.17,
+        "worst_bs1": 80.16,
+        "mean_obj": 90.58,
+        "mean_bs1": 89.72,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          85.37,
+          85.57,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          95.59,
+          83.57,
+          95.59,
+          84.57,
+          80.16,
+          93.79
+        ]
+      },
+      "eta_2_tm_1.25": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 76.15,
+        "acc_180_bs1": 72.34,
+        "worst_obj": 76.15,
+        "worst_bs1": 72.34,
+        "mean_obj": 88.95,
+        "mean_bs1": 88.26,
+        "curve_obj": [
+          94.79,
+          94.99,
+          83.57,
+          95.39,
+          84.57,
+          76.15,
+          93.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.59,
+          83.17,
+          95.39,
+          83.97,
+          72.34,
+          93.59
+        ]
+      },
+      "eta_4_tm_1.25": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 78.36,
+        "acc_180_bs1": 74.95,
+        "worst_obj": 78.36,
+        "worst_bs1": 74.95,
+        "mean_obj": 89.47,
+        "mean_bs1": 88.75,
+        "curve_obj": [
+          94.79,
+          95.39,
+          83.17,
+          95.39,
+          84.97,
+          78.36,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.79,
+          83.57,
+          95.39,
+          84.37,
+          74.95,
+          93.39
+        ]
+      },
+      "eta_6_tm_1.25": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 78.16,
+        "acc_180_bs1": 75.75,
+        "worst_obj": 78.16,
+        "worst_bs1": 75.75,
+        "mean_obj": 89.47,
+        "mean_bs1": 88.89,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          84.97,
+          78.16,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.99,
+          83.57,
+          95.39,
+          84.37,
+          75.75,
+          93.39
+        ]
+      },
+      "eta_10_tm_1.25": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 78.16,
+        "acc_180_bs1": 76.75,
+        "worst_obj": 78.16,
+        "worst_bs1": 76.75,
+        "mean_obj": 89.47,
+        "mean_bs1": 89.01,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          84.97,
+          78.16,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.99,
+          83.37,
+          95.39,
+          84.37,
+          76.75,
+          93.39
+        ]
+      },
+      "eta_15_tm_1.25": {
+        "acc_150_clean": 95.39,
+        "acc_180_obj": 79.16,
+        "acc_180_bs1": 76.75,
+        "worst_obj": 79.16,
+        "worst_bs1": 76.75,
+        "mean_obj": 89.61,
+        "mean_bs1": 89.01,
+        "curve_obj": [
+          94.79,
+          95.59,
+          83.17,
+          95.39,
+          84.97,
+          79.16,
+          94.19
+        ],
+        "curve_bs1": [
+          94.79,
+          94.99,
+          83.37,
+          95.39,
+          84.37,
+          76.75,
+          93.39
+        ]
+      }
+    },
+    "Gastrodia_elata": {
+      "eta_2_tm_1.00": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.27,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.27,
+        "mean_obj": 99.01,
+        "mean_bs1": 98.97,
+        "curve_obj": [
+          99.26,
+          99.26,
+          98.51,
+          99.5,
+          99.26,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.26,
+          98.51,
+          99.5,
+          99.5,
+          98.27,
+          98.51
+        ]
+      },
+      "eta_4_tm_1.00": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.27,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.27,
+        "mean_obj": 99.05,
+        "mean_bs1": 99.01,
+        "curve_obj": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.26,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.5,
+          98.27,
+          98.51
+        ]
+      },
+      "eta_6_tm_1.00": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.27,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.27,
+        "mean_obj": 99.01,
+        "mean_bs1": 98.97,
+        "curve_obj": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.01,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.26,
+          98.27,
+          98.51
+        ]
+      },
+      "eta_10_tm_1.00": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.27,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.27,
+        "mean_obj": 99.01,
+        "mean_bs1": 98.97,
+        "curve_obj": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.01,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.26,
+          98.27,
+          98.51
+        ]
+      },
+      "eta_15_tm_1.00": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.51,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.51,
+        "mean_obj": 99.01,
+        "mean_bs1": 99.01,
+        "curve_obj": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.01,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.26,
+          98.76,
+          99.5,
+          99.26,
+          98.51,
+          98.51
+        ]
+      },
+      "eta_2_tm_1.10": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 97.77,
+        "worst_obj": 98.02,
+        "worst_bs1": 97.77,
+        "mean_obj": 98.8,
+        "mean_bs1": 98.73,
+        "curve_obj": [
+          99.26,
+          98.51,
+          98.02,
+          99.5,
+          98.76,
+          98.27,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          98.76,
+          98.27,
+          99.5,
+          99.5,
+          97.77,
+          98.02
+        ]
+      },
+      "eta_4_tm_1.10": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 98.02,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.02,
+        "mean_obj": 98.87,
+        "mean_bs1": 98.83,
+        "curve_obj": [
+          99.26,
+          98.76,
+          98.02,
+          99.5,
+          99.01,
+          98.27,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.01,
+          98.51,
+          99.5,
+          99.5,
+          98.02,
+          98.02
+        ]
+      },
+      "eta_6_tm_1.10": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 98.02,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.02,
+        "mean_obj": 98.83,
+        "mean_bs1": 98.83,
+        "curve_obj": [
+          99.26,
+          98.76,
+          98.02,
+          99.5,
+          98.76,
+          98.27,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.01,
+          98.51,
+          99.5,
+          99.5,
+          98.02,
+          98.02
+        ]
+      },
+      "eta_10_tm_1.10": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 98.02,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.02,
+        "mean_obj": 98.87,
+        "mean_bs1": 98.8,
+        "curve_obj": [
+          99.26,
+          98.76,
+          98.02,
+          99.5,
+          99.01,
+          98.27,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.01,
+          98.51,
+          99.5,
+          99.26,
+          98.02,
+          98.02
+        ]
+      },
+      "eta_15_tm_1.10": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.02,
+        "acc_180_bs1": 98.27,
+        "worst_obj": 98.02,
+        "worst_bs1": 98.02,
+        "mean_obj": 98.83,
+        "mean_bs1": 98.83,
+        "curve_obj": [
+          99.26,
+          98.76,
+          98.02,
+          99.5,
+          99.01,
+          98.02,
+          99.26
+        ],
+        "curve_bs1": [
+          99.26,
+          99.01,
+          98.51,
+          99.5,
+          99.26,
+          98.27,
+          98.02
+        ]
+      },
+      "eta_2_tm_1.25": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 96.78,
+        "worst_obj": 97.77,
+        "worst_bs1": 96.78,
+        "mean_obj": 98.69,
+        "mean_bs1": 98.27,
+        "curve_obj": [
+          99.26,
+          98.51,
+          97.77,
+          99.5,
+          98.76,
+          98.27,
+          98.76
+        ],
+        "curve_bs1": [
+          99.26,
+          97.77,
+          97.77,
+          99.5,
+          99.5,
+          96.78,
+          97.28
+        ]
+      },
+      "eta_4_tm_1.25": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 97.03,
+        "worst_obj": 97.77,
+        "worst_bs1": 97.03,
+        "mean_obj": 98.73,
+        "mean_bs1": 98.48,
+        "curve_obj": [
+          99.26,
+          98.51,
+          97.77,
+          99.5,
+          98.76,
+          98.27,
+          99.01
+        ],
+        "curve_bs1": [
+          99.26,
+          98.51,
+          97.77,
+          99.5,
+          99.5,
+          97.03,
+          97.77
+        ]
+      },
+      "eta_6_tm_1.25": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 97.03,
+        "worst_obj": 97.77,
+        "worst_bs1": 97.03,
+        "mean_obj": 98.76,
+        "mean_bs1": 98.48,
+        "curve_obj": [
+          99.26,
+          98.76,
+          97.77,
+          99.5,
+          98.76,
+          98.27,
+          99.01
+        ],
+        "curve_bs1": [
+          99.26,
+          98.51,
+          97.77,
+          99.5,
+          99.5,
+          97.03,
+          97.77
+        ]
+      },
+      "eta_10_tm_1.25": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 97.03,
+        "worst_obj": 97.77,
+        "worst_bs1": 97.03,
+        "mean_obj": 98.76,
+        "mean_bs1": 98.51,
+        "curve_obj": [
+          99.26,
+          98.76,
+          97.77,
+          99.5,
+          98.76,
+          98.27,
+          99.01
+        ],
+        "curve_bs1": [
+          99.26,
+          98.76,
+          97.77,
+          99.5,
+          99.5,
+          97.03,
+          97.77
+        ]
+      },
+      "eta_15_tm_1.25": {
+        "acc_150_clean": 99.5,
+        "acc_180_obj": 98.27,
+        "acc_180_bs1": 97.03,
+        "worst_obj": 97.77,
+        "worst_bs1": 97.03,
+        "mean_obj": 98.73,
+        "mean_bs1": 98.51,
+        "curve_obj": [
+          99.26,
+          98.76,
+          97.77,
+          99.5,
+          98.51,
+          98.27,
+          99.01
+        ],
+        "curve_bs1": [
+          99.26,
+          98.76,
+          97.77,
+          99.5,
+          99.5,
+          97.03,
+          97.77
+        ]
+      }
+    }
+  },
+  "elapsed_sec": 797.33
+}
