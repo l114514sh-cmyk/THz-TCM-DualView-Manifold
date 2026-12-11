@@ -1,0 +1,458 @@
+{
+  "modules": {
+    "Module0_Locked_Baseline": {
+      "Astragali Radix (Root)": {
+        "scan_acc": 87.66,
+        "fold_sd": 3.08,
+        "macro_f1": 0.8769,
+        "pellet_acc": 92.5,
+        "pellet_ratio": "74/80"
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "scan_acc": 96.39,
+        "fold_sd": 2.33,
+        "macro_f1": 0.964,
+        "pellet_acc": 100.0,
+        "pellet_ratio": "100/100"
+      },
+      "Gastrodia elata (Tuber)": {
+        "scan_acc": 98.51,
+        "fold_sd": 0.51,
+        "macro_f1": 0.9852,
+        "pellet_acc": 100.0,
+        "pellet_ratio": "82/82"
+      }
+    },
+    "Pilot1A_Repeatability_Prior": {
+      "Astragali Radix (Root)": {
+        "1A-Pure-Unsup-R": {
+          "scan_acc": 87.15,
+          "fold_sd": 3.38,
+          "macro_f1": 0.8716,
+          "pellet_acc": 91.25,
+          "pellet_ratio": "73/80"
+        },
+        "1A-Hybrid-MCUVE*sqrt(R)": {
+          "scan_acc": 86.9,
+          "fold_sd": 4.01,
+          "macro_f1": 0.8695,
+          "pellet_acc": 91.25,
+          "pellet_ratio": "73/80"
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "1A-Pure-Unsup-R": {
+          "scan_acc": 96.39,
+          "fold_sd": 2.06,
+          "macro_f1": 0.9641,
+          "pellet_acc": 99.0,
+          "pellet_ratio": "99/100"
+        },
+        "1A-Hybrid-MCUVE*sqrt(R)": {
+          "scan_acc": 96.39,
+          "fold_sd": 2.33,
+          "macro_f1": 0.964,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "100/100"
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "1A-Pure-Unsup-R": {
+          "scan_acc": 99.26,
+          "fold_sd": 0.61,
+          "macro_f1": 0.9926,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "82/82"
+        },
+        "1A-Hybrid-MCUVE*sqrt(R)": {
+          "scan_acc": 99.01,
+          "fold_sd": 0.94,
+          "macro_f1": 0.9901,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "82/82"
+        }
+      }
+    },
+    "Pilot1B_Pellet_Distributional": {
+      "Astragali Radix (Root)": {
+        "1B-PelletMean": {
+          "pellet_acc": 86.25,
+          "pellet_ratio": "69/80",
+          "pellet_macro_f1": 0.8621
+        },
+        "1B-PelletMean+WithinSD": {
+          "pellet_acc": 90.0,
+          "pellet_ratio": "72/80",
+          "pellet_macro_f1": 0.9001
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "1B-PelletMean": {
+          "pellet_acc": 98.0,
+          "pellet_ratio": "98/100",
+          "pellet_macro_f1": 0.98
+        },
+        "1B-PelletMean+WithinSD": {
+          "pellet_acc": 94.0,
+          "pellet_ratio": "94/100",
+          "pellet_macro_f1": 0.94
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "1B-PelletMean": {
+          "pellet_acc": 98.78,
+          "pellet_ratio": "81/82",
+          "pellet_macro_f1": 0.9881
+        },
+        "1B-PelletMean+WithinSD": {
+          "pellet_acc": 98.78,
+          "pellet_ratio": "81/82",
+          "pellet_macro_f1": 0.9881
+        }
+      }
+    },
+    "Pilot2A_Dielectric_TF": {
+      "Astragali Radix (Root)": {
+        "2A-TF-Only": {
+          "scan_acc": 81.86,
+          "fold_sd": 3.56,
+          "macro_f1": 0.8194,
+          "pellet_acc": 86.25,
+          "pellet_ratio": "69/80"
+        },
+        "2A-DualView+DielectricTF": {
+          "scan_acc": 86.4,
+          "fold_sd": 2.18,
+          "macro_f1": 0.8641,
+          "pellet_acc": 91.25,
+          "pellet_ratio": "73/80"
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "2A-TF-Only": {
+          "scan_acc": 94.19,
+          "fold_sd": 3.76,
+          "macro_f1": 0.9421,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "100/100"
+        },
+        "2A-DualView+DielectricTF": {
+          "scan_acc": 95.39,
+          "fold_sd": 3.2,
+          "macro_f1": 0.954,
+          "pellet_acc": 99.0,
+          "pellet_ratio": "99/100"
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "2A-TF-Only": {
+          "scan_acc": 99.01,
+          "fold_sd": 0.93,
+          "macro_f1": 0.9901,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "82/82"
+        },
+        "2A-DualView+DielectricTF": {
+          "scan_acc": 99.26,
+          "fold_sd": 0.61,
+          "macro_f1": 0.9926,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "82/82"
+        }
+      }
+    },
+    "Pilot2A_Thickness_Stress_Test": {
+      "Astragali Radix (Root)": {
+        "Locked_DualView": {
+          "clean_acc": 87.66,
+          "S1_test10pct_mean": 76.32,
+          "S1_drop": -11.34,
+          "S2_all15pct_mean": 85.06,
+          "S2_drop": -2.6
+        },
+        "SNV_Only_View1": {
+          "clean_acc": 86.65,
+          "S1_test10pct_mean": 86.65,
+          "S1_drop": -0.0,
+          "S2_all15pct_mean": 87.15,
+          "S2_drop": 0.5
+        },
+        "TF_Only": {
+          "clean_acc": 81.86,
+          "S1_test10pct_mean": 81.31,
+          "S1_drop": -0.55,
+          "S2_all15pct_mean": 81.53,
+          "S2_drop": -0.33
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "Locked_DualView": {
+          "clean_acc": 96.39,
+          "S1_test10pct_mean": 85.81,
+          "S1_drop": -10.58,
+          "S2_all15pct_mean": 92.92,
+          "S2_drop": -3.47
+        },
+        "SNV_Only_View1": {
+          "clean_acc": 91.98,
+          "S1_test10pct_mean": 91.98,
+          "S1_drop": 0.0,
+          "S2_all15pct_mean": 90.98,
+          "S2_drop": -1.0
+        },
+        "TF_Only": {
+          "clean_acc": 94.19,
+          "S1_test10pct_mean": 90.02,
+          "S1_drop": -4.17,
+          "S2_all15pct_mean": 92.65,
+          "S2_drop": -1.54
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "Locked_DualView": {
+          "clean_acc": 98.51,
+          "S1_test10pct_mean": 95.89,
+          "S1_drop": -2.62,
+          "S2_all15pct_mean": 98.84,
+          "S2_drop": 0.33
+        },
+        "SNV_Only_View1": {
+          "clean_acc": 98.27,
+          "S1_test10pct_mean": 98.27,
+          "S1_drop": -0.0,
+          "S2_all15pct_mean": 98.27,
+          "S2_drop": 0.0
+        },
+        "TF_Only": {
+          "clean_acc": 99.01,
+          "S1_test10pct_mean": 98.91,
+          "S1_drop": -0.1,
+          "S2_all15pct_mean": 99.17,
+          "S2_drop": 0.16
+        }
+      }
+    },
+    "Pilot2B_Raw_TD_FD_Physics": {
+      "Astragali Radix (Root)": {
+        "2B-TimeDomain-Only-16d": {
+          "scan_acc": 85.89,
+          "macro_f1": 0.8595,
+          "pellet_acc": 88.75,
+          "pellet_ratio": "71/80"
+        },
+        "2B-DualView+TD+FD": {
+          "scan_acc": 87.15,
+          "fold_sd": 3.2,
+          "macro_f1": 0.8723,
+          "pellet_acc": 92.5,
+          "pellet_ratio": "74/80"
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "2B-TimeDomain-Only-16d": {
+          "scan_acc": 86.17,
+          "macro_f1": 0.8619,
+          "pellet_acc": 92.0,
+          "pellet_ratio": "92/100"
+        },
+        "2B-DualView+TD+FD": {
+          "scan_acc": 96.39,
+          "fold_sd": 2.73,
+          "macro_f1": 0.964,
+          "pellet_acc": 99.0,
+          "pellet_ratio": "99/100"
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "2B-TimeDomain-Only-16d": {
+          "scan_acc": 98.76,
+          "macro_f1": 0.9876,
+          "pellet_acc": 100.0,
+          "pellet_ratio": "82/82"
+        },
+        "2B-DualView+TD+FD": {
+          "scan_acc": 97.77,
+          "fold_sd": 2.6,
+          "macro_f1": 0.9777,
+          "pellet_acc": 98.78,
+          "pellet_ratio": "81/82"
+        }
+      }
+    },
+    "Pilot3A_Learning_Curve": {
+      "Astragali Radix (Root)": {
+        "k=4": {
+          "Proposed_DualView": "71.43% ± 3.89%",
+          "TrackA_Raw_SVM": "63.97% ± 5.99%",
+          "TrackB_PLSDA": "73.53% ± 1.76%",
+          "TrackB_RF": "72.90% ± 5.39%"
+        },
+        "k=8": {
+          "Proposed_DualView": "79.93% ± 4.39%",
+          "TrackA_Raw_SVM": "72.81% ± 3.17%",
+          "TrackB_PLSDA": "80.89% ± 3.96%",
+          "TrackB_RF": "78.25% ± 6.64%"
+        },
+        "k=12": {
+          "Proposed_DualView": "79.12% ± 0.27%",
+          "TrackA_Raw_SVM": "73.07% ± 2.28%",
+          "TrackB_PLSDA": "79.75% ± 3.37%",
+          "TrackB_RF": "79.74% ± 6.38%"
+        },
+        "k=16": {
+          "Proposed_DualView": "91.55% ± 1.60%",
+          "TrackA_Raw_SVM": "82.67% ± 1.83%",
+          "TrackB_PLSDA": "90.74% ± 4.21%",
+          "TrackB_RF": "88.20% ± 1.43%"
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "k=4": {
+          "Proposed_DualView": "86.05% ± 3.17%",
+          "TrackA_Raw_SVM": "59.73% ± 2.67%",
+          "TrackB_PLSDA": "84.04% ± 0.63%",
+          "TrackB_RF": "79.78% ± 1.03%"
+        },
+        "k=8": {
+          "Proposed_DualView": "88.75% ± 0.80%",
+          "TrackA_Raw_SVM": "75.05% ± 2.55%",
+          "TrackB_PLSDA": "86.75% ± 1.04%",
+          "TrackB_RF": "85.19% ± 0.59%"
+        },
+        "k=12": {
+          "Proposed_DualView": "90.98% ± 2.28%",
+          "TrackA_Raw_SVM": "78.13% ± 2.82%",
+          "TrackB_PLSDA": "86.31% ± 2.49%",
+          "TrackB_RF": "80.47% ± 3.90%"
+        },
+        "k=16": {
+          "Proposed_DualView": "96.32% ± 1.27%",
+          "TrackA_Raw_SVM": "81.93% ± 3.60%",
+          "TrackB_PLSDA": "90.63% ± 1.30%",
+          "TrackB_RF": "92.64% ± 1.73%"
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "k=4": {
+          "Proposed_DualView": "91.15% ± 1.39%",
+          "TrackA_Raw_SVM": "86.52% ± 3.67%",
+          "TrackB_PLSDA": "90.02% ± 1.19%",
+          "TrackB_RF": "91.15% ± 2.14%"
+        },
+        "k=8": {
+          "Proposed_DualView": "96.60% ± 1.69%",
+          "TrackA_Raw_SVM": "91.19% ± 2.47%",
+          "TrackB_PLSDA": "96.33% ± 0.90%",
+          "TrackB_RF": "96.33% ± 1.45%"
+        },
+        "k=12": {
+          "Proposed_DualView": "98.03% ± 0.56%",
+          "TrackA_Raw_SVM": "94.28% ± 2.79%",
+          "TrackB_PLSDA": "95.47% ± 1.11%",
+          "TrackB_RF": "96.06% ± 2.01%"
+        },
+        "k=16": {
+          "Proposed_DualView": "97.77% ± 2.40%",
+          "TrackA_Raw_SVM": "95.51% ± 1.59%",
+          "TrackB_PLSDA": "97.00% ± 0.53%",
+          "TrackB_RF": "96.99% ± 1.43%"
+        }
+      }
+    },
+    "Pilot3B_Split_Conformal": {
+      "Astragali Radix (Root)": {
+        "alpha=0.10": {
+          "scan_coverage_pct": 91.69,
+          "scan_avg_set_size": 1.45,
+          "scan_singleton_rate_pct": 68.01,
+          "scan_singleton_acc_pct": 93.33,
+          "pellet_coverage_pct": 97.5,
+          "pellet_avg_set_size": 1.57,
+          "pellet_singleton_rate_pct": 65.0,
+          "pellet_singleton_acc_pct": 100.0
+        },
+        "alpha=0.05": {
+          "scan_coverage_pct": 94.46,
+          "scan_avg_set_size": 1.76,
+          "scan_singleton_rate_pct": 56.68,
+          "scan_singleton_acc_pct": 95.56,
+          "pellet_coverage_pct": 97.5,
+          "pellet_avg_set_size": 1.57,
+          "pellet_singleton_rate_pct": 65.0,
+          "pellet_singleton_acc_pct": 100.0
+        }
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "alpha=0.10": {
+          "scan_coverage_pct": 90.98,
+          "scan_avg_set_size": 0.95,
+          "scan_singleton_rate_pct": 94.99,
+          "scan_singleton_acc_pct": 95.78,
+          "pellet_coverage_pct": 98.0,
+          "pellet_avg_set_size": 1.0,
+          "pellet_singleton_rate_pct": 96.0,
+          "pellet_singleton_acc_pct": 100.0
+        },
+        "alpha=0.05": {
+          "scan_coverage_pct": 94.99,
+          "scan_avg_set_size": 1.04,
+          "scan_singleton_rate_pct": 93.99,
+          "scan_singleton_acc_pct": 95.95,
+          "pellet_coverage_pct": 98.0,
+          "pellet_avg_set_size": 1.0,
+          "pellet_singleton_rate_pct": 96.0,
+          "pellet_singleton_acc_pct": 100.0
+        }
+      },
+      "Gastrodia elata (Tuber)": {
+        "alpha=0.10": {
+          "scan_coverage_pct": 87.62,
+          "scan_avg_set_size": 0.88,
+          "scan_singleton_rate_pct": 87.62,
+          "scan_singleton_acc_pct": 100.0,
+          "pellet_coverage_pct": 91.46,
+          "pellet_avg_set_size": 0.91,
+          "pellet_singleton_rate_pct": 91.46,
+          "pellet_singleton_acc_pct": 100.0
+        },
+        "alpha=0.05": {
+          "scan_coverage_pct": 92.82,
+          "scan_avg_set_size": 0.93,
+          "scan_singleton_rate_pct": 93.32,
+          "scan_singleton_acc_pct": 99.47,
+          "pellet_coverage_pct": 91.46,
+          "pellet_avg_set_size": 0.91,
+          "pellet_singleton_rate_pct": 91.46,
+          "pellet_singleton_acc_pct": 100.0
+        }
+      }
+    },
+    "Pilot3C_OOD_Detection": {
+      "Astragali Radix (Root)": {
+        "C1_real_corrupted_n": 6,
+        "C1_real_corrupted_auroc": 0.9958,
+        "C2_unseen_origin_maha_scan_auroc": 0.4039,
+        "C2_unseen_origin_maha_pellet_auroc": 0.3851,
+        "C2_unseen_origin_prob_scan_auroc": 0.7936,
+        "C2_unseen_origin_prob_pellet_auroc": 0.8325
+      },
+      "Ziziphi Spinosae Semen (Seed)": {
+        "C1_real_corrupted_n": 1,
+        "C1_real_corrupted_auroc": 0.998,
+        "C2_unseen_origin_maha_scan_auroc": 0.4174,
+        "C2_unseen_origin_maha_pellet_auroc": 0.4065,
+        "C2_unseen_origin_prob_scan_auroc": 0.8776,
+        "C2_unseen_origin_prob_pellet_auroc": 0.9193
+      },
+      "Gastrodia elata (Tuber)": {
+        "C1_real_corrupted_n": 1,
+        "C1_real_corrupted_auroc": 1.0,
+        "C2_unseen_origin_maha_scan_auroc": 0.5359,
+        "C2_unseen_origin_maha_pellet_auroc": 0.5433,
+        "C2_unseen_origin_prob_scan_auroc": 0.7563,
+        "C2_unseen_origin_prob_pellet_auroc": 0.7485
+      }
+    }
+  },
+  "total_elapsed_sec": 1416.72
+}

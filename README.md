@@ -1,20 +1,21 @@
-# ISG-MKF (V4/V5), THz-ShieldNet V3 & TIRG-THz: Multi-Laboratory Leakage-Free, Single-Specimen Shift-Gated, and Conformal-Certified THz-TDS Chemometrics
+# ISG-MKF: Batch-Free Single-Specimen Shift-Gated Multi-View Fusion for THz-TDS (IPT Submission + Archived CHEMOLAB V2–V5)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-green.svg)](https://www.python.org/)
 [![Validation: Object-Disjoint Group CV](https://img.shields.io/badge/Validation-Object--Disjoint%20Group%20CV-brightgreen.svg)](#reproducibility--verification)
 
-This repository archives the latest **ISG-MKF (V4/V5 — CHEMOLAB Submission)** reproducible pipelines, verified JSON/NPZ outputs, 300-DPI figures, and submission manuscripts, alongside archived **THz-ShieldNet V3** and **TIRG-THz V2.3** releases:
+This repository archives the final ***Infrared Physics & Technology* (IPT) submitted manuscript package**, alongside the full **ISG-MKF (V4/V5)** reproducible pipelines, verified JSON/NPZ outputs, 300-DPI figures, and earlier archived **CHEMOLAB V4/V3/V2.3** releases:
 
-> **ISG-MKF (V4/V5 — Latest CHEMOLAB Submission): Single-Specimen Shift-Gated Multi-Kernel Fusion for Robust Terahertz Time-Domain Spectral Classification Across Matrices**  
-> **THz-ShieldNet V3 (Archived): Leakage-Free, Shift-Aware, and Conformal-Certified Multi-Cohort Classification for Terahertz Time-Domain Spectroscopy**  
-> **TIRG-THz V2.3 (Archived): Thickness-Resilient, Repeatability-Guided Terahertz Chemometrics with Conformal and Out-of-Distribution Reliability Across Botanical Matrices**  
+> **Submitted Manuscript (*Infrared Physics & Technology*, Dec 7, 2026): Batch-Free Single-Specimen Shift-Gated Multi-View Fusion for Thickness-Resilient Terahertz Time-Domain Spectral Classification Across Matrices**  
+> **中文题名（IPT 终稿）：面向太赫兹时域光谱单件在线检测的抗厚度失配多物理视图融合与分布外拒识方法**  
+> **Archived CHEMOLAB V4/V5 Draft:** Single-Specimen Shift-Gated Multi-Kernel Fusion for Robust Terahertz Time-Domain Spectral Classification Across Matrices  
+> **Archived THz-ShieldNet V3 / TIRG-THz V2.3 Releases:** Included under `THz_TCM_Research/06_论文写作/` and `04_Python数据处理/` for full traceability  
 > Sihao Liu<sup>a</sup> (`liu3100853087@gmail.com`, ORCID: `0009-0001-2758-1488`), Ziyuan Zhu<sup>a</sup> (`zzy2630816871@gmail.com`, ORCID: `0009-0005-1153-4926`), Hongjun Xiang<sup>a</sup> (`xhj2164618758@gmail.com`), Wenjing Li<sup>a</sup> (`2712950900@qq.com`), Yin Shen<sup>a,\*</sup> (`shenyin285819016@126.com`, ORCID: `0000-0002-3221-7875`)  
 > *<sup>a</sup>College of Artificial Intelligence Medicine, Chongqing Medical University, Chongqing 400016, China*
 
 ---
 
-## Key Highlights (ISG-MKF V4/V5 — Latest CHEMOLAB Submission)
+## Key Highlights (IPT Submitted Manuscript / ISG-MKF)
 
 - **Multi-Laboratory Leakage Audit (6,984 Spectra, 395 Objects, 4 Independent Laboratories)**: Same-classifier (`RBF-SVM`) object-grouped auditing across `Astragali Radix`, `Ziziphi Spinosae Semen`, `Gastrodia elata`, RDG kidney stones (`DOI: 10.57745/4YV9ZZ`), Zenodo Luo 2026 polymers (`DOI: 10.5281/zenodo.23941282`), and Mendeley 2026 ginseng (`DOI: 10.17632/k4pjjjmgnr`) removes up to `42.4%` scan-level inflation while 100-iteration group Y-scrambling (`p = 0.0099`) confirms true chemical signal.
 - **Minimax Cross-Matrix Three-View Fusion (`V_inv` + `V_diel` + `V_amp`)**: Combines first-order thickness-insensitive ratio `ρ_TF`, dielectric loss tangent / group index, and amplitude spectra (`3,580` `V_inv` channels evaluated safely in dual kernel space with specimen-level unsupervised ICC weighting):
@@ -62,6 +63,8 @@ This repository archives the latest **ISG-MKF (V4/V5 — CHEMOLAB Submission)** 
 ```text
 .
 ├── requirements.txt                                   # Exact tested core Python dependencies
+├── REUSABLE_RESEARCH_METHODOLOGY.md                   # Distilled 7-stage experimental & leakage-proof workflow guide
+├── NEXT_PAPER_STARTER.md                              # Starter checklist for follow-on spectroscopy studies
 ├── draw_pipeline.py                                   # Archived V1 Scheme 1 generator
 └── THz_TCM_Research/
     ├── 01_原始实验数据/                                 # Cached .npz dual-channel spectra (0.22–1.04 THz)
@@ -69,34 +72,38 @@ This repository archives the latest **ISG-MKF (V4/V5 — CHEMOLAB Submission)** 
     │   ├── 酸枣仁/suanzaoren_fast_cache.npz
     │   └── 天麻/tianma_fast_cache.npz
     ├── 04_Python数据处理/
+    │   ├── build_ipt_submission_docx.py               # Builds final IPT EN/ZH/Bilingual DOCX, Supp, Cover Letter, Highlights & Title Page
     │   ├── run_v4_lean_master.py                      # ISG-MKF (V4/V5) lean 6-cohort 10-seed benchmark, FFT ±30%, OOD & Group-CV+
     │   ├── run_v41_audit_upgrades.py                  # Exact 6,984-spectrum audit, PLS-DA/RF/MLP baselines, aligned ablation & Joint Q+U TTA
     │   ├── run_v5_ddsimca_patch.py                    # Per-class DD-SIMCA 21-class OOD benchmark update
-    │   ├── plot_v4_figures.py                         # Generates all 7 300 DPI ISG-MKF V4/V5 figures (.png + .pdf) in V4_Master/Figures/
-    │   ├── build_v4_submission_docx.py                # Builds EN/ZH/Bilingual manuscripts, Supplementary S1-S5, Cover Letter & Highlights with QA
+    │   ├── plot_v4_figures.py                         # Generates all 7 300 DPI ISG-MKF figures (.png + .pdf) in V4_Master/Figures/
+    │   ├── build_v4_submission_docx.py                # Archived CHEMOLAB V4/V5 DOCX submission builder
     │   ├── run_v3_master_engine.py                    # Archived THz-ShieldNet V3 master engine
     │   ├── plot_v3_master_figures.py                  # Generates all 7 300 DPI V3 figures (.png + .pdf) in V3_Master/Figures/
     │   ├── run_v3_cross_domain_transfer_arena.py      # 7 cross-domain method transfers (Speech DCT, NIR EPO, Vision SA/SHOT, Stack6, EEG, BCI)
     │   ├── run_v3_math_breakthrough_opt.py            # V3 Theorems 1-4 prototype & FFT +/-20% verification
     │   ├── run_v3_feasibility_pilot.py                # Multi-lab leakage audit & OOD/conformal pilot across 6 cohorts
     │   ├── probe_public_and_local_datasets.py         # External public benchmark & local probe metadata audit
+    │   ├── build_v3_submission_docx.py                # Archived CHEMOLAB V3 DOCX builder
     │   ├── run_chemolab_v2_master.py                  # CHEMOLAB V2.1 master pipeline (3-seed CV, 500-perm, DL, OOD, Conformal)
     │   ├── run_chemolab_v21_physics_addendum.py       # Non-circular F1/F2/F2-S2 optical physics & measured DR(ω) correlation
     │   ├── run_chemolab_v22_review_addendum.py        # Equal-weight (w=1) ablation, detrended DR, External V2 ginseng reconciliation
     │   ├── run_chemolab_v23_p0_p1_p2.py               # V2.3 raw-TD Δt_p extrapolation & FFT re-inversion, Bruggeman 2D grid, 10-seed & plateau
     │   ├── plot_chemolab_v2_figures.py                # Generates all 12 300 DPI CHEMOLAB V2.3 figures (Scheme 1, Fig 1–8, S1–S3)
+    │   ├── build_chemolab_v2_docx.py                  # Archived CHEMOLAB V2.3 DOCX builder
     │   ├── run_unified_double_nested_all.py           # Archived V1 pipeline (retained for traceability)
     │   └── run_strict_leakage_audit.py                # Archived V1 leakage audit (retained for traceability)
     ├── 05_实验结果/
     │   ├── V4_Master/                                 # V4_Master_Summary.json, V41_Upgrades_Summary.json, V41_Physics_Plot_Data.npz, Figures/ (Fig 1-7)
     │   ├── V3_Master/                                 # V3_Master_Summary.json, V3_Plot_Data.npz, V3_Master_Report.md, Figures/ (Fig 1-7)
     │   ├── V3_Pilot/                                  # Multi-lab probe, feasibility pilot, math opt & cross-domain transfer JSONs
-    │   ├── CHEMOLAB_V2/
-    │   │   ├── CHEMOLAB_V2_Master_Summary.json        # Machine-readable V2.1/V2.2/V2.3 benchmarks, audits & physics results
-    │   │   └── CHEMOLAB_V2_Plot_Data.npz              # Cached plot arrays, Bruggeman grids, 10-seed traces & DR curves
-    │   └── 模型结果/                                   # Archived V1 result summaries
+    │   ├── CHEMOLAB_V2/                               # V2.1/V2.2/V2.3 JSON summaries, plot caches & aligned raw-TD cache
+    │   └── 模型结果/                                   # Archived V1 & innovation pilot result summaries
     └── 06_论文写作/
-        ├── CHEMOLAB_V4_Submission/                    # Final EN/ZH/Bilingual DOCX, ZH Final MD, Supplementary S1-S5, Cover Letter & Highlights
+        ├── IPT_Submission/                            # Final submitted Infrared Physics & Technology EN/ZH/Bilingual DOCX, MD, Supp, Cover Letter & Highlights
+        ├── CHEMOLAB_V4_Submission/                    # Archived CHEMOLAB V4/V5 submission package
+        ├── CHEMOLAB_V3_Submission/                    # Archived CHEMOLAB V3 submission package
+        ├── CHEMOLAB_V2_Submission/                    # Archived CHEMOLAB V2.3 submission package
         └── CHEMOLAB_V2_Figures/                       # All 12 300 DPI V2.3 figures (Scheme 1, Fig 1–8, S1–S3)
 ```
 
@@ -116,12 +123,12 @@ pip install torch openpyxl
 # and extract the CSV files into:
 # THz_TCM_Research/01_原始实验数据/External_Ginseng_Mendeley/Dataset/
 
-# 3. Run ISG-MKF (V4/V5) reproducible suite, figures, and manuscript builder
+# 3. Run ISG-MKF reproducible suite, figures, and final IPT manuscript builder
 python THz_TCM_Research/04_Python数据处理/run_v4_lean_master.py
 python THz_TCM_Research/04_Python数据处理/run_v41_audit_upgrades.py
 python THz_TCM_Research/04_Python数据处理/run_v5_ddsimca_patch.py
 python THz_TCM_Research/04_Python数据处理/plot_v4_figures.py
-python THz_TCM_Research/04_Python数据处理/build_v4_submission_docx.py
+python THz_TCM_Research/04_Python数据处理/build_ipt_submission_docx.py
 
 # 4. (Archived) Run V2.1–V2.3 computational pipelines sequentially
 python THz_TCM_Research/04_Python数据处理/run_chemolab_v2_master.py
@@ -138,4 +145,4 @@ python THz_TCM_Research/04_Python数据处理/plot_chemolab_v2_figures.py
 
 ## Data Availability & Citation
 
-The cached dual-channel THz-TDS spectra (`.npz`), `TIRG-THz` analysis scripts, V2.3 summary JSON/NPZ outputs, and all 12 300 DPI figures are publicly provided in this repository. External benchmark tablets are cited via their public Mendeley Data DOI (`https://doi.org/10.17632/hvbp5mdtxx.2`). All in-house THz-TDS spectral data (including the raw instrument `.xlsx` exports) were provided by Yin Shen (Chongqing Medical University); raw time-domain exports are available from the corresponding author upon reasonable request (**Yin Shen**, `shenyin285819016@126.com`).
+Public external benchmarks are openly available via **Recherche Data Gouv** (`https://doi.org/10.57745/4YV9ZZ`), **Zenodo** (`https://doi.org/10.5281/zenodo.23941282`), and **Mendeley Data** (`https://doi.org/10.17632/k4pjjjmgnr` and `https://doi.org/10.17632/hvbp5mdtxx.2`). The cached dual-channel THz-TDS spectra (`.npz`), ISG-MKF analysis scripts, verified JSON/NPZ outputs, all 300 DPI figures, and the complete *Infrared Physics & Technology* (IPT) submission package are archived at `https://github.com/l114514sh-cmyk/THz-TCM-DualView-Manifold`. All in-house THz-TDS spectral data (including the raw instrument `.xlsx` exports) were provided by **Yin Shen** (Chongqing Medical University); raw time-domain exports are available from the corresponding author upon reasonable request (`shenyin285819016@126.com`).
